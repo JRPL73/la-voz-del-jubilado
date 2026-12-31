@@ -1064,6 +1064,24 @@ function recycleTopBlock(pool,seen,keyOf,levelOf){
  const topKeys=new Set(pool.filter(n=>levelOf(n)===top).map(keyOf));
  return seen.filter(k=>!topKeys.has(k));
 }
+/* Historial en el propio navegador (localStorage, sin cuentas ni datos
+   personales y sin enviar nada a ningún servidor): los IDs de las
+   noticias ya MOSTRADAS quedan guardados en D.seenFeed/D.seenNews y no
+   se repiten en sesiones siguientes mientras queden sin ver; solo al
+   agotarse todas vuelven las vistas hace más tiempo. Las elegidas para
+   una ronda se reservan en memoria (reservedNews) para no repetirlas
+   dentro de la sesión, pero solo pasan al historial guardado cuando se
+   enseñan de verdad (markNewsSeen en show): si se cierra la app a mitad
+   de ronda, las no enseñadas no se pierden. Si se cambia de móvil o de
+   navegador, o se borran los datos del sitio, el historial empieza de
+   nuevo: es el límite de guardar solo en el aparato. */
+const reservedNews=new Set();
+function markNewsSeen(n){
+ if(!n||(ses&&ses.preview))return;
+ if(n.feed)D.seenFeed=[...(D.seenFeed||[]).filter(k=>k!==n.id),n.id].slice(-600);
+ else{const k=storyKey(n);D.seenNews=[...(D.seenNews||[]).filter(x=>x!==k),k].slice(-600)}
+ save();
+}
 function pickFeedNews(first){
  /* Orden Jesús 31/12/2026: las coincidentes de portadas del día
     (categoria Portadas, orden_portadas 1-7, nunca barajadas) abren la
@@ -1071,17 +1089,19 @@ function pickFeedNews(first){
     locales de siempre (A Coruña > Galicia > España) mezcladas con las
     restantes de portadas, dos locales y una de portadas, también en
     rondas siguientes. Sin portadas, orden local de siempre. */
- let seen=Array.isArray(D.seenFeed)?D.seenFeed:[];
+ const seen=[...(Array.isArray(D.seenFeed)?D.seenFeed:[]),...reservedNews];
  const portadas=feedNews.filter(n=>n.c==='Portadas').sort((a,b)=>a.ordenPortadas-b.ordenPortadas);
  const resto=feedNews.filter(n=>n.c!=='Portadas');
- if(first){
-  seen=recycleTopBlock(resto,seen,n=>n.id,n=>n.prio);
-  const pids=new Set(portadas.map(n=>n.id));
-  if(portadas.length&&portadas.every(n=>seen.includes(n.id)))seen=seen.filter(id=>!pids.has(id)); /* portadas nuevas del día: vuelven a abrir */
- }
  const seenSet=new Set(seen);
- const pPend=portadas.filter(n=>!seenSet.has(n.id));
- const locales=priorityBlocks(shuffle(resto),seen,n=>n.id,n=>n.prio,Math.max(D.cfg.num,12));
+ let pPend=portadas.filter(n=>!seenSet.has(n.id));
+ if(!pPend.length&&portadas.length&&resto.every(n=>seenSet.has(n.id))){
+  /* todo visto: nuevo ciclo por las portadas vistas hace más tiempo */
+  const rank=new Map(seen.map((k,i)=>[k,i]));
+  pPend=portadas.slice().sort((a,b)=>(rank.get(a.id)??-1)-(rank.get(b.id)??-1));
+ }
+ const localesAll=priorityBlocks(shuffle(resto),seen,n=>n.id,n=>n.prio,Math.max(D.cfg.num,12));
+ /* mientras queden noticias sin ver (portadas o locales), ninguna repetida entra en la ronda */
+ const locales=(pPend.length+resto.filter(n=>!seenSet.has(n.id)).length>=D.cfg.num)?localesAll.filter(n=>!seenSet.has(n.id)):localesAll;
  const out=[];
  if(first)out.push(...pPend.splice(0,3));
  let li=0;
@@ -1090,9 +1110,7 @@ function pickFeedNews(first){
   if(out.length<D.cfg.num&&pPend.length)out.push(pPend.shift());
   if(li>=locales.length&&pPend.length&&out.length<D.cfg.num)out.push(pPend.shift());
  }
- const chosen=out.map(n=>n.id);
- D.seenFeed=[...seen.filter(id=>!chosen.includes(id)),...chosen].slice(-600);
- save();
+ out.forEach(n=>reservedNews.add(n.id)); /* reserva de sesión; al historial guardado pasan al enseñarse */
  return out;
 }
 /* Lugares y monumentos de su ciudad: SIN GPS, nunca se pide permiso de
@@ -1336,8 +1354,7 @@ function pickNews(first){
  const poolAll=dedupeNews([...boot,...active()]); /* si el RSS trae la misma noticia local, se queda la versión del feed, con su pregunta */
  const keyOf=n=>n.feed?n.id:storyKey(n);
  const levelOf=n=>{if(n.feed)return n.prio-1;const i=D.prio.indexOf(n.c);return i<0?99:i};
- let seen=[...(Array.isArray(D.seenNews)?D.seenNews:[]),...(Array.isArray(D.seenFeed)?D.seenFeed:[])];
- if(first)seen=recycleTopBlock(poolAll.filter(n=>n.c!=='Familia'),seen,keyOf,levelOf); /* la sesión abre por A Coruña aunque el historial lo hubiera consumido */
+ const seen=[...(Array.isArray(D.seenNews)?D.seenNews:[]),...(Array.isArray(D.seenFeed)?D.seenFeed:[]),...reservedNews];
  const seenSet=new Set(seen);
  const rss=shuffle(poolAll.filter(n=>!n.feed)).map(n=>[n,newsScore(n)*0.35+Math.random()*30]) /* orden DENTRO de cada bloque RSS: internet primero; positiva y cercana solo inclinan la balanza del barajado */.sort((x,y)=>((y[0].id[0]==='r')-(x[0].id[0]==='r'))||(y[1]-x[1])).map(x=>x[0]);
  const a=[...shuffle(poolAll.filter(n=>n.feed)),...rss]; /* locales barajadas entre sí y delante de su bloque */
@@ -1348,10 +1365,7 @@ function pickNews(first){
   fam=a.filter(n=>n.c==='Familia'&&seenSet.has(keyOf(n))).sort((x,y)=>rank.get(keyOf(x))-rank.get(keyOf(y)))[0];
  }
  if(fam)l.push(fam);
- const chosenFeed=l.filter(n=>n.feed).map(n=>n.id),chosenNews=l.filter(n=>!n.feed).map(storyKey);
- D.seenFeed=[...(Array.isArray(D.seenFeed)?D.seenFeed:[]).filter(k=>!chosenFeed.includes(k)&&seen.includes(k)),...chosenFeed].slice(-600);
- D.seenNews=[...(Array.isArray(D.seenNews)?D.seenNews:[]).filter(k=>!chosenNews.includes(k)&&seen.includes(k)),...chosenNews].slice(-600);
- save();
+ l.forEach(n=>reservedNews.add(keyOf(n))); /* reserva de sesión; al historial guardado pasan al enseñarse */
  return l;
 }
 function start(){
@@ -1752,6 +1766,7 @@ function show(){
  if(x.g)return game(x);
  const n=x.n,img=safeImg(n.img);
  ses.seen.add(n.id);
+ markNewsSeen(n); /* queda en el historial local: no se repetirá en la próxima sesión */
  const txtSents=newsSentences(n,D.cfg.stars),txt=txtSents.join(' '); /* ★ hasta 3 frases · ★★ hasta 4 · ★★★ texto amplio, siempre de la propia noticia */
  say=n.t+'. '+txt;help=t().listenNews+'. '+navLabel(t().next);
  const visual=newsVisual(n); /* foto real arriba, titular debajo; si la suya falla, la del lugar */
