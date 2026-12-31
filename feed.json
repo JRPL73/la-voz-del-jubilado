@@ -4,10 +4,10 @@
  "fecha": "2026-12-31",
  "idioma": "es",
  "total_noticias": 136,
- "total_items": 256,
+ "total_items": 264,
  "conteos": {
   "noticia": 136,
-  "actividad": 55,
+  "actividad": 63,
   "video": 24,
   "lugar_ciudad": 40,
   "juego_html": 1
@@ -38,10 +38,10 @@
    "total": 11
   },
   "total_noticias": 136,
-  "actividades": 55,
+  "actividades": 63,
   "videos": 24,
   "lugares_ciudad": 40,
-  "total_items": 256,
+  "total_items": 264,
   "orden": "1 A Coruña ciudad y comarca, 2 Galicia, 3 España. Barajar solo dentro de cada bloque; la primera noticia de cada sesión es del bloque 1."
  },
  "fuentes_locales_usadas": {
@@ -14200,6 +14200,238 @@
     "bytes": 66781,
     "ok": true
    }
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-014",
+   "pregunta": "Complete el refrán: «De tal palo…»",
+   "opciones": [
+    "tal astilla",
+    "tal casa",
+    "tal sombra"
+   ],
+   "respuesta_correcta": "tal astilla",
+   "dato_corto": "Refrán completo: «De tal palo, tal astilla». Los hijos se parecen a sus padres.",
+   "foto_url": "https://images.pexels.com/photos/4111664/pexels-photo-4111664.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "pregunta_foto_url": "https://images.pexels.com/photos/4111664/pexels-photo-4111664.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (troncos de leña); fuente: Pexels https://www.pexels.com/search/piles/ · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 451690 bytes)",
+   "foto_fuente_pagina": "https://www.pexels.com/search/piles/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 451690,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-015",
+   "pregunta": "Complete el refrán: «Grano a grano…»",
+   "opciones": [
+    "se llena el granero",
+    "se hace el pan",
+    "llega el invierno"
+   ],
+   "respuesta_correcta": "se llena el granero",
+   "dato_corto": "Refrán completo: «Grano a grano se llena el granero». Poco a poco se consigue mucho.",
+   "foto_url": "https://images.pexels.com/photos/17708988/pexels-photo-17708988.jpeg?auto=compress&w=600",
+   "pregunta_foto_url": "https://images.pexels.com/photos/17708988/pexels-photo-17708988.jpeg?auto=compress&w=600",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (campo de trigo); fuente: Pexels https://www.pexels.com/search/crop/ · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 74374 bytes)",
+   "foto_fuente_pagina": "https://www.pexels.com/search/crop/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 74374,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-016",
+   "pregunta": "Complete el refrán: «Año de nieves…»",
+   "opciones": [
+    "año de bienes",
+    "año de lluvias",
+    "año de frío"
+   ],
+   "respuesta_correcta": "año de bienes",
+   "dato_corto": "Refrán completo: «Año de nieves, año de bienes». La nieve deja agua buena para el campo.",
+   "foto_url": "https://images.pexels.com/photos/3796325/pexels-photo-3796325.jpeg?w=1260&h=750&dpr=1",
+   "pregunta_foto_url": "https://images.pexels.com/photos/3796325/pexels-photo-3796325.jpeg?w=1260&h=750&dpr=1",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (pueblo nevado en invierno); fuente: https://www.pexels.com/photo/village-with-houses-near-mountains-in-winter-under-cloudy-sky-3796325/ · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 242526 bytes)",
+   "foto_fuente_pagina": "https://www.pexels.com/photo/village-with-houses-near-mountains-in-winter-under-cloudy-sky-3796325/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 242526,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-017",
+   "pregunta": "Complete el refrán: «Donde comen dos…»",
+   "opciones": [
+    "comen tres",
+    "comen cinco",
+    "no come nadie"
+   ],
+   "respuesta_correcta": "comen tres",
+   "dato_corto": "Refrán completo: «Donde comen dos, comen tres». En la mesa siempre cabe uno más.",
+   "foto_url": "https://images.pexels.com/photos/6185387/pexels-photo-6185387.jpeg?auto=compress&w=1600",
+   "pregunta_foto_url": "https://images.pexels.com/photos/6185387/pexels-photo-6185387.jpeg?auto=compress&w=1600",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (familia comiendo en la mesa); fuente: Pexels · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 174609 bytes)",
+   "foto_fuente_pagina": "Pexels",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 174609,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-018",
+   "pregunta": "Complete el refrán: «Cada oveja…»",
+   "opciones": [
+    "con su pareja",
+    "con su lana",
+    "por el campo"
+   ],
+   "respuesta_correcta": "con su pareja",
+   "dato_corto": "Refrán completo: «Cada oveja con su pareja». Cada persona busca su compañía.",
+   "foto_url": "https://images.pexels.com/photos/5855552/pexels-photo-5855552.jpeg?cs=tinysrgb&dpr=1&w=500",
+   "pregunta_foto_url": "https://images.pexels.com/photos/5855552/pexels-photo-5855552.jpeg?cs=tinysrgb&dpr=1&w=500",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (ovejas en el campo); fuente: Pexels · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 52363 bytes)",
+   "foto_fuente_pagina": "Pexels",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 52363,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-019",
+   "pregunta": "Complete el refrán: «Quien a buen árbol se arrima…»",
+   "opciones": [
+    "buena sombra le cobija",
+    "buena fruta recoge",
+    "buen camino encuentra"
+   ],
+   "respuesta_correcta": "buena sombra le cobija",
+   "dato_corto": "Refrán completo: «Quien a buen árbol se arrima, buena sombra le cobija». Acercarse a buena gente ayuda mucho.",
+   "foto_url": "https://images.pexels.com/photos/9459617/pexels-photo-9459617.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+   "pregunta_foto_url": "https://images.pexels.com/photos/9459617/pexels-photo-9459617.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (árbol grande con sombra); fuente: https://www.pexels.com/photo/photograph-of-a-tree-surrounded-by-green-plants-9459617/ · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 335679 bytes)",
+   "foto_fuente_pagina": "https://www.pexels.com/photo/photograph-of-a-tree-surrounded-by-green-plants-9459617/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 335679,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-020",
+   "pregunta": "Complete el refrán: «A buen hambre…»",
+   "opciones": [
+    "no hay pan duro",
+    "no hay mesa puesta",
+    "no hay prisa"
+   ],
+   "respuesta_correcta": "no hay pan duro",
+   "dato_corto": "Refrán completo: «A buen hambre no hay pan duro». Con hambre, todo sabe bien.",
+   "foto_url": "https://www.grocerycouponguide.com/wp-content/uploads/2026/05/pexels-beyza-yalcin-153182170-30785707.jpg",
+   "pregunta_foto_url": "https://www.grocerycouponguide.com/wp-content/uploads/2026/05/pexels-beyza-yalcin-153182170-30785707.jpg",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (pan casero); fuente: Pexels, vía https://www.grocerycouponguide.com/articles/why-bread-prices-are-finally-stabilizing-and-what-it-means-for-your-grocery-bill/ · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 103690 bytes)",
+   "foto_fuente_pagina": "https://www.grocerycouponguide.com/articles/why-bread-prices-are-finally-stabilizing-and-what-it-means-for-your-grocery-bill/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 103690,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "refran",
+   "id": "act-refran-021",
+   "pregunta": "Complete el refrán: «La paciencia es…»",
+   "opciones": [
+    "la madre de la ciencia",
+    "la amiga del tiempo",
+    "la llave de la casa"
+   ],
+   "respuesta_correcta": "la madre de la ciencia",
+   "dato_corto": "Refrán completo: «La paciencia es la madre de la ciencia». Con calma se aprende y se hace bien.",
+   "foto_url": "https://images.pexels.com/photos/5585246/pexels-photo-5585246.jpeg?auto=compress&cs=tinysrgb&w=600",
+   "pregunta_foto_url": "https://images.pexels.com/photos/5585246/pexels-photo-5585246.jpeg?auto=compress&cs=tinysrgb&w=600",
+   "foto_tipo": "referencia_tema",
+   "foto_credito": "Foto real de referencia (manos tejiendo); fuente: Pexels https://www.pexels.com/search/knitwork/ · Foto verificada 2026-12-31 por GET con Referer externo (200, image/jpeg, 88875 bytes)",
+   "foto_fuente_pagina": "https://www.pexels.com/search/knitwork/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 88875,
+    "ok": true
+   },
+   "fecha": "2026-12-31",
+   "tanda": "refranes-2026-12-31"
   }
  ],
  "secuencia_sugerida": [
@@ -14246,14 +14478,14 @@
   "verificacion": "Noticias comprobadas el 2026-12-31 por GET con Referer externo (hotlink): status 200, content-type image/*, magic bytes y tamaño razonable; resultado en foto_verificacion de cada ítem. Actividades, lugares, vídeos y juego mantienen su foto real verificada al entrar en el feed.",
   "conteos_por_tipo": {
    "propia": 69,
-   "referencia_tema": 113,
+   "referencia_tema": 121,
    "referencia_lugar": 9,
    "miniatura_video": 24,
    "propia_lugar": 41
   },
-  "total_items_con_foto": 256,
-  "total_items": 256,
-  "url_distintas": 236
+  "total_items_con_foto": 264,
+  "total_items": 264,
+  "url_distintas": 244
  },
  "actualizacion_2026_12_31": {
   "noticias_nuevas_hoy_ayer": 20,
