@@ -219,13 +219,18 @@ button.newsText .expandHint{display:block;margin-top:10px;font-weight:700;color:
    siempre visibles, para avanzar/retroceder sin salir de la app. Si el medio
    bloquea el iframe (X-Frame-Options/CSP), el mismo escenario muestra el texto
    completo interno con aviso y las mismas flechas. */
-.newsstage{position:fixed;inset:0;z-index:40;background:#fff;display:flex;flex-direction:column}
+.newsstage{position:fixed;inset:0;z-index:40;background:#fff;display:flex;flex-direction:column;width:100%;width:100dvw;height:100%;height:100dvh;max-width:100dvw;overflow:hidden}/* dvh/dvw: en el móvil el escenario sigue al hueco visible real (barra del navegador que aparece/desaparece), con fallback a % */
 .newsstage:fullscreen{width:100%;height:100%}
 body.newsfull{overflow:hidden}
-.newsbar{flex:0 0 auto;display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;background:var(--green2);color:#fff;padding:8px 12px;box-shadow:0 4px 16px rgba(35,64,58,.35);z-index:6}
-.newsbar .src{font-weight:700;flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.newsbar{flex:0 0 auto;display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;background:var(--green2);color:#fff;padding:calc(8px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px));box-shadow:0 4px 16px rgba(35,64,58,.35);z-index:6}
+.newsbar .src{font-weight:700;flex:1 1 0;min-width:0;overflow-wrap:anywhere}/* basis 0: la fuente se encoge con … en el móvil en vez de empujar los botones a otra línea y robar pantalla al periódico */
 .newsbar .hint{flex:1 1 100%;font-size:.82rem;line-height:1.35}
 .newsbar button{min-height:56px;padding:8px 16px;border-color:#fff;background:#fff;color:var(--green2);flex:0 0 auto}
+/* Página original protegida y responsive: el iframe es muy alto (8 veces el
+   hueco visible, --frameh; lo ajusta fitNewsFrame en px al abrir y al rotar/
+   redimensionar, con fallback CSS 800svh) y de ancho exacto del móvil
+   (width:100%), así el periódico aplica su diseño móvil a tamaño natural,
+   sin zoom raro ni scroll horizontal. El desplazamiento lo hace el
    contenedor que desplaza (overflow-y:auto) y lleva pointer-events:none,
    así ningún toque llega a sus enlaces; encima va una capa transparente
    fija (.newsshield, sticky) que captura todos los clics y deja pasar el
@@ -236,14 +241,14 @@ body.newsfull{overflow:hidden}
    resaltado gris semitransparente que Android/Chrome pinta al tocar un
    elemento (-webkit-tap-highlight-color); ese resaltado, al cubrir toda la
    pantalla, era el velo grisáceo que se veía sobre el periódico. */
-.newsframewrap{--frameh:800vh;position:relative;flex:1 1 auto;min-height:0;background:#fff;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;-webkit-tap-highlight-color:transparent}
+.newsframewrap{--frameh:800vh;--frameh:800svh;position:relative;flex:1 1 auto;min-height:0;min-width:0;width:100%;max-width:100%;background:#fff;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
 /* El iframe nace oculto tras el fondo blanco opaco de carga: si el periódico
    bloquea verse dentro (página gris de error del navegador) nunca se ve ese
    gris; solo se muestra (.ready) cuando la página cargó de verdad, y si está
    bloqueada se pasa al texto completo (watchNewsFrame). */
-.newsframewrap iframe{display:block;width:100%;height:var(--frameh);border:0;background:#fff;pointer-events:none;opacity:0;transition:opacity .25s ease;-webkit-tap-highlight-color:transparent}
+.newsframewrap iframe{display:block;width:100%;max-width:100%;height:var(--frameh);border:0;background:#fff;pointer-events:none;opacity:0;transition:opacity .25s ease;-webkit-tap-highlight-color:transparent}
 .newsframewrap iframe.ready{opacity:1}
-.newsshield{position:sticky;top:0;z-index:3;width:100%;height:100%;margin-top:calc(-1 * var(--frameh));background:transparent;border:0;outline:0;box-shadow:none;opacity:1;filter:none;backdrop-filter:none;-webkit-backdrop-filter:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;touch-action:pan-y}
+.newsshield{position:sticky;top:0;z-index:3;width:100%;height:var(--frameview,100%);margin-top:calc(-1 * var(--frameh));background:transparent;border:0;outline:0;box-shadow:none;opacity:1;filter:none;backdrop-filter:none;-webkit-backdrop-filter:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;touch-action:pan-y}
 .newsloading{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-weight:700;color:var(--green2);background:#fff;pointer-events:none}
 .newsscroll{flex:1 1 auto;overflow:auto;padding:14px 14px calc(156px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));scroll-padding-bottom:calc(156px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:linear-gradient(165deg,#e4f5ec 0%,#fdf3df 55%,#e9e4fb 100%)}/* mismo hueco inferior amplio que en main: la noticia ampliada tampoco queda tapada por flechas/Escuchar */
 .newsscroll .card{max-width:48rem;margin:0 auto;text-align:center}
@@ -279,7 +284,7 @@ body.newsfull{overflow:hidden}
 .check{display:flex;align-items:center;gap:12px;min-height:56px;font-weight:700;cursor:pointer}
 .check input{width:34px;height:34px;accent-color:var(--green)}
 @media(orientation:landscape) and (max-height:540px){.newsgrid{display:grid;grid-template-columns:1fr 1.5fr;gap:16px;align-items:center}.pic{height:56vh}h1{font-size:1.25rem}main{padding-bottom:calc(98px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}button.arrowbtn{width:62px;height:62px;min-width:62px;min-height:62px}button.listenbtn,button.origbtn{width:62px;height:62px;min-width:62px;min-height:62px}.newsscroll{padding-bottom:calc(98px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
-@media(max-width:520px){#sectionPill{max-width:34vw;font-size:.92rem;padding:4px 10px}.pic{height:21vh}.pic.lugar{height:34vh}div.pic{font-size:11vh}.card{padding:14px 14px}.row{margin:10px 0}main{padding-top:8px}.pill{font-size:.68rem;padding:5px 8px}.iconbtn{min-width:48px;min-height:54px;padding:4px 6px;font-size:1.1rem}h1{font-size:1.35rem}.big{font-size:1.9rem}button.arrowbtn{width:68px;height:68px;min-width:68px;min-height:68px;font-size:1.9rem;border-radius:19px}button.listenbtn,button.origbtn{width:68px;height:68px;min-width:68px;min-height:68px;font-size:1.85rem}.centerbtns{gap:10px}}
+@media(max-width:520px){.newsbar .src{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.9rem;min-width:58px}.newsbar .hint{font-size:.72rem;line-height:1.3}.newsbar button{min-height:52px;padding:6px 9px;font-size:.84rem;white-space:nowrap;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}#sectionPill{max-width:34vw;font-size:.92rem;padding:4px 10px}.pic{height:21vh}.pic.lugar{height:34vh}div.pic{font-size:11vh}.card{padding:14px 14px}.row{margin:10px 0}main{padding-top:8px}.pill{font-size:.68rem;padding:5px 8px}.iconbtn{min-width:48px;min-height:54px;padding:4px 6px;font-size:1.1rem}h1{font-size:1.35rem}.big{font-size:1.9rem}button.arrowbtn{width:68px;height:68px;min-width:68px;min-height:68px;font-size:1.9rem;border-radius:19px}button.listenbtn,button.origbtn{width:68px;height:68px;min-width:68px;min-height:68px;font-size:1.85rem}.centerbtns{gap:10px}}
 @media print{header,#splash,.overlay,.newsstage,button.arrowbtn,.centerbtns{display:none!important}}
 
 /* ===== Portada animada: el periódico se abre y entra solo =====
@@ -1845,6 +1850,27 @@ function exitNewsFull(){ /* solo la pantalla completa de la noticia, no la gener
    about:blank accesible o nunca carga; si carga de otro dominio, acceder a su
    dirección lanza error (eso es que sí se ve). Si aun así quedara en blanco,
    la barra superior ofrece «Ver texto aquí» siempre visible. */
+/* Ajuste responsive exacto del marco original: --frameh = 8 veces el alto
+   visible real del contenedor (entre la barra y el borde inferior) y
+   --frameview = ese alto visible, en px. Así el iframe ocupa todo el hueco
+   sin huecos ni cortes en cualquier móvil/orientación, la capa anti-clic
+   cubre exactamente lo visible y no dependemos de vh (que en el navegador
+   móvil incluye la zona bajo la barra de direcciones). Al rotar o cambiar
+   el tamaño se recalcula conservando la proporción de lectura. */
+function fitNewsFrame(){
+ const wrap=$('#newsFrameWrap');if(!wrap)return;
+ const viewH=wrap.clientHeight;if(!viewH)return;
+ const frameH=viewH*8,prevH=parseFloat(wrap.style.getPropertyValue('--frameh'))||0;
+ const ratio=prevH>viewH?wrap.scrollTop/Math.max(1,prevH-viewH):0;
+ wrap.style.setProperty('--frameview',viewH+'px');
+ wrap.style.setProperty('--frameh',frameH+'px');
+ if(prevH&&Math.abs(prevH-frameH)>2)wrap.scrollTop=ratio*Math.max(0,frameH-viewH);
+}
+if(!window.__newsFrameFit){window.__newsFrameFit=1;
+ addEventListener('resize',fitNewsFrame);
+ addEventListener('orientationchange',()=>setTimeout(fitNewsFrame,60));
+ if(window.visualViewport)visualViewport.addEventListener('resize',fitNewsFrame);
+}
 function watchNewsFrame(frame,n){
  let settled=false;
  const blocked=()=>{if(settled||!frame.isConnected||expanded!==n||expandedMode!=='frame')return;settled=true;showExpanded(n,'text',true)};
@@ -1896,7 +1922,7 @@ function showExpanded(n,mode,notice){
  hydratePictos(m);restartScan();
  const stage=m.querySelector('.newsstage');
  if(stage)enterNewsFull(stage);
- if(expandedMode==='frame'){const frame=$('#newsFrame');if(frame)watchNewsFrame(frame,n)}
+ if(expandedMode==='frame'){fitNewsFrame();requestAnimationFrame(fitNewsFrame);const frame=$('#newsFrame');if(frame)watchNewsFrame(frame,n)}
  /* sin locución al abrir: la voz solo suena si se pulsa Escuchar */
 }
 const NT={ /* textos de los vídeos de noticias (RTVE y G24) */
