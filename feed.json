@@ -3,46 +3,20 @@
  "generado": "2026-12-31T10:45:00+01:00",
  "fecha": "2026-12-31",
  "idioma": "es",
- "total_noticias": 136,
- "total_items": 270,
+ "total_noticias": 141,
+ "total_items": 275,
  "conteos": {
-  "noticia": 136,
+  "noticia": 141,
   "actividad": 69,
   "video": 24,
   "lugar_ciudad": 40,
   "juego_html": 1
  },
  "conteos_por_bloque": {
-  "bloque_1_a_coruna_y_comarca": {
-   "total": 76,
-   "ciudad_a_coruna": 38,
-   "comarca": 38,
-   "comarca_por_localidad": {
-    "Arteixo": 7,
-    "Culleredo": 5,
-    "Bergondo": 2,
-    "Curtis": 2,
-    "Oleiros": 9,
-    "Carral": 2,
-    "Cambre": 2,
-    "Sada": 3,
-    "Betanzos": 2,
-    "Abegondo": 3,
-    "Paderne": 1
-   }
-  },
-  "bloque_2_galicia": {
-   "total": 49
-  },
-  "bloque_3_espana": {
-   "total": 11
-  },
-  "total_noticias": 136,
-  "actividades": 69,
-  "videos": 24,
-  "lugares_ciudad": 40,
-  "total_items": 270,
-  "orden": "1 A Coruña ciudad y comarca, 2 Galicia, 3 España. Barajar solo dentro de cada bloque; la primera noticia de cada sesión es del bloque 1."
+  "Portadas": 7,
+  "A Coruña": 76,
+  "Galicia": 48,
+  "España": 10
  },
  "fuentes_locales_usadas": {
   "bloque_1_a_coruna_y_comarca": {
@@ -5745,6 +5719,237 @@
  },
  "items": [
   {
+   "id": "2026-12-31-espana-001",
+   "fecha": "2026-12-31",
+   "lugar": "Madrid",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "titular": "Esta noche, las doce uvas con el reloj de la Puerta del Sol",
+   "resumen_corto": "Esta noche, en Madrid, el reloj de la Puerta del Sol dará las doce campanadas. Con cada campanada se come una uva de la suerte. Primero suenan los cuartos: con ellos aún no se come.",
+   "resumen_largo": "Esta noche despedimos el año con las doce uvas. El reloj de la Puerta del Sol, en Madrid, marcará la medianoche. Primero baja la bola y suenan los cuatro cuartos, con sonidos dobles. Después vienen las doce campanadas, una a una. Con cada campanada, una uva, para tener suerte en el año nuevo.",
+   "foto_url": "https://lavozdeibiza.com/wp-content/uploads/2024/12/Noche-vieja.jpg",
+   "foto_credito": "Foto real de referencia; fuente: La Voz de Ibiza",
+   "pregunta": "¿Qué se come con cada campanada de fin de año?",
+   "opciones": [
+    "una uva",
+    "una aceituna",
+    "un caramelo"
+   ],
+   "respuesta_correcta": "una uva",
+   "fuente_nombre": "Artículo 14",
+   "fuente_url": "https://www.articulo14.es/sociedad/como-distinguir-los-cuartos-de-las-campanadas-de-nochevieja-para-no-equivocarte-con-las-uvas-20261230.html",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://www.articulo14.es/sociedad/como-distinguir-los-cuartos-de-las-campanadas-de-nochevieja-para-no-equivocarte-con-las-uvas-20261230.html",
+   "pregunta_foto_url": "https://bicosshop.com/themes/bicosshop/assets/img/bicos-home-juguetes.webp",
+   "orden_lectura": 126,
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen, magic bytes y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/webp",
+    "bytes": 88284,
+    "ok": true
+   },
+   "tipo": "noticia",
+   "orden_portadas": 1,
+   "coincidencia_portadas": "Nochevieja/campanadas: tema de fin de año en casi todas las portadas del 31/12/2026 (lasportadas.es)"
+  },
+  {
+   "id": "2026-12-31-galicia-001",
+   "fecha": "2026-12-31",
+   "lugar": "Santiago de Compostela",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "titular": "Hoy se abre la Puerta Santa de la Catedral de Santiago",
+   "resumen_corto": "Hoy, en Santiago de Compostela, se abre la Puerta Santa de la Catedral. La ceremonia es a las once y media de la mañana, en la plaza de la Quintana. Se podrá ver en directo en la TVG.",
+   "resumen_largo": "Hoy empieza el Año Santo en Santiago de Compostela. El arzobispo abrirá la Puerta Santa de la Catedral, en la plaza de la Quintana. La ceremonia será a las once y media de la mañana y se verá en la TVG. Desde mañana, los peregrinos podrán entrar por esa puerta. Quedará abierta todo el año 2027.",
+   "foto_url": "https://images.mnstatic.com/e6/bf/e6bf24751de2edbe96d38f86f5fa9c52.jpg",
+   "foto_credito": "Foto real de referencia; fuente: https://www.caminosantiagocompostela.com/es/news/camino-de-santiago-resumen-de-noticias-27-dic-2026/",
+   "pregunta": "¿Qué puerta se abre hoy en la Catedral de Santiago?",
+   "opciones": [
+    "la Puerta Santa",
+    "la puerta del mercado",
+    "la puerta del museo"
+   ],
+   "respuesta_correcta": "la Puerta Santa",
+   "fuente_nombre": "Catedral de Santiago",
+   "fuente_url": "https://catedraldesantiago.es/apertura-de-la-puerta-santa-e-inicio-del-ano-santo-compostelano-2027/",
+   "foto_tipo": "referencia_tema",
+   "foto_fuente_pagina": "https://catedraldesantiago.es/apertura-de-la-puerta-santa-e-inicio-del-ano-santo-compostelano-2027/",
+   "pregunta_foto_url": "https://images.mnstatic.com/e6/bf/e6bf24751de2edbe96d38f86f5fa9c52.jpg",
+   "orden_lectura": 77,
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2026-12-31",
+    "metodo": "GET con Referer externo; status, content-type imagen, magic bytes y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 600000,
+    "ok": true
+   },
+   "tipo": "noticia",
+   "orden_portadas": 2,
+   "coincidencia_portadas": "Año Santo 2027/Puerta Santa: portada de La Voz de Galicia y tema gallego del día en lasportadas.es"
+  },
+  {
+   "id": "2026-12-31-portadas-003",
+   "fecha": "2026-12-31",
+   "lugar": "España",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "orden_portadas": 3,
+   "titular": "El euro cumple 25 años en nuestros bolsillos",
+   "resumen_corto": "Mañana, 1 de enero, el euro cumple 25 años en nuestros bolsillos. Los billetes y las monedas llegaron en 2002. Antes pagábamos con pesetas.",
+   "resumen_largo": "El 1 de enero de 2002 empezamos a pagar con billetes y monedas de euro. Fue en doce países a la vez. En España dejamos la peseta, que valía 166 pesetas por cada euro. Mañana se cumplen 25 años de aquel cambio. El dinero en efectivo sigue usándose mucho.",
+   "foto_url": "https://images.pexels.com/photos/210600/pexels-photo-210600.jpeg?auto=compress&cs=tinysrgb&w=1000",
+   "foto_credito": "Foto real de referencia de monedas de euro: Pixabay en Pexels",
+   "pregunta": "¿Cuántos años cumple mañana el euro en nuestros bolsillos?",
+   "opciones": [
+    "25 años",
+    "10 años",
+    "50 años"
+   ],
+   "respuesta_correcta": "25 años",
+   "fuente_nombre": "Revista Ejecutivos / Banco de España",
+   "fuente_url": "https://ejecutivos.es/noticias/el-euro-cumple-25-anos-en-circulacion-con-la-vista-puesta-en-su-version-digital/",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://ejecutivos.es/noticias/el-euro-cumple-25-anos-en-circulacion-con-la-vista-puesta-en-su-version-digital/",
+   "pregunta_foto_url": "https://images.pexels.com/photos/210600/pexels-photo-210600.jpeg?auto=compress&cs=tinysrgb&w=1000",
+   "orden_lectura": 3,
+   "foto_verificada": true,
+   "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
+   "tipo": "noticia",
+   "coincidencia_portadas": "«El euro cumple 25 años» en portada de Diario de Navarra y tema económico del día"
+  },
+  {
+   "id": "2026-12-31-portadas-004",
+   "fecha": "2026-12-31",
+   "lugar": "España",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "orden_portadas": 4,
+   "titular": "Las pensiones suben un 3,5 % desde mañana",
+   "resumen_corto": "Las pensiones suben un 3,5 % desde mañana, 1 de enero. La subida llega sola, sin pedirla. Las pensiones más bajas suben más.",
+   "resumen_largo": "Desde el 1 de enero las pensiones suben un 3,5 % en general. No hay que hacer ningún papel: la subida llega sola en la paga de enero. Las pensiones mínimas y las no contributivas suben más, entre un 8 % y un 14 % según el caso.",
+   "foto_url": "https://www.eldiariodemadrid.es/media/eldiariodemadrid/images/2024/03/26/2024032610093689214.jpg",
+   "foto_credito": "Foto real de la noticia; fuente: El Diario de Madrid",
+   "pregunta": "¿Cuánto suben las pensiones en general desde mañana?",
+   "opciones": [
+    "un 3,5 %",
+    "un 10 %",
+    "no suben"
+   ],
+   "respuesta_correcta": "un 3,5 %",
+   "fuente_nombre": "El Diario de Madrid",
+   "fuente_url": "https://www.eldiariodemadrid.es/economia/pensiones-suben-35-1-enero-cuanto-cobraran-jubilados-2027/20261231121545150380.html",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://www.eldiariodemadrid.es/economia/pensiones-suben-35-1-enero-cuanto-cobraran-jubilados-2027/20261231121545150380.html",
+   "pregunta_foto_url": "https://www.eldiariodemadrid.es/media/eldiariodemadrid/images/2024/03/26/2024032610093689214.jpg",
+   "orden_lectura": 4,
+   "foto_verificada": true,
+   "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
+   "tipo": "noticia",
+   "coincidencia_portadas": "Precios y economía doméstica de enero: portada de 20 Minutos y tema coincidente de fin de año"
+  },
+  {
+   "id": "2026-12-31-portadas-005",
+   "fecha": "2026-12-31",
+   "lugar": "España",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "orden_portadas": 5,
+   "titular": "En enero suben el gas y algunos recibos de casa",
+   "resumen_corto": "En enero suben el gas y algunos recibos de casa. El gas regulado sube un 8,5 %. También suben los sellos de Correos.",
+   "resumen_largo": "El año nuevo trae subidas en algunos recibos. El gas regulado de casa sube un 8,5 % desde el 1 de enero. También suben los sellos de Correos y algunas tarifas de teléfono e internet. Conviene mirar los recibos de enero con calma.",
+   "foto_url": "https://elfolio.es/wp-content/uploads/2026/12/Que-sube-de-precio-en-enero-de-2027.webp",
+   "foto_credito": "Foto real de la noticia; fuente: El Folio",
+   "pregunta": "¿Qué recibo de casa sube un 8,5 % en enero?",
+   "opciones": [
+    "el gas",
+    "el agua del grifo",
+    "la comunidad"
+   ],
+   "respuesta_correcta": "el gas",
+   "fuente_nombre": "El Folio",
+   "fuente_url": "https://elfolio.es/que-sube-de-precio-en-enero-de-2027/",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://elfolio.es/que-sube-de-precio-en-enero-de-2027/",
+   "pregunta_foto_url": "https://elfolio.es/wp-content/uploads/2026/12/Que-sube-de-precio-en-enero-de-2027.webp",
+   "orden_lectura": 5,
+   "foto_verificada": true,
+   "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
+   "tipo": "noticia",
+   "coincidencia_portadas": "«La luz, el agua o el gas subirán desde el 1 de enero»: portada de 20 Minutos"
+  },
+  {
+   "id": "2026-12-31-portadas-006",
+   "fecha": "2026-12-31",
+   "lugar": "Galicia",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "orden_portadas": 6,
+   "titular": "La gripe crece en Galicia y la vacuna sigue hasta el 24 de enero",
+   "resumen_corto": "La gripe crece en Galicia estos días. La vacuna sigue puesta hasta el 24 de enero. Es gratis y protege, sobre todo a los mayores.",
+   "resumen_largo": "Galicia ha entrado en la ola de la gripe y hay más consultas e ingresos, sobre todo en personas mayores. La campaña de vacunación se ha alargado hasta el 24 de enero. Vacunarse es gratis y ayuda a pasar la gripe más suave. También conviene abrigarse y ventilar la casa.",
+   "foto_url": "https://images.pexels.com/photos/8413212/pexels-photo-8413212.jpeg?auto=compress&cs=tinysrgb&w=1000",
+   "foto_credito": "Foto real de referencia de vacunación: SHVETS production en Pexels",
+   "pregunta": "¿Hasta cuándo se puede poner la vacuna de la gripe en Galicia?",
+   "opciones": [
+    "hasta el 24 de enero",
+    "hasta mañana",
+    "ya no se puede"
+   ],
+   "respuesta_correcta": "hasta el 24 de enero",
+   "fuente_nombre": "Cadena SER Galicia / Consellería de Sanidade",
+   "fuente_url": "https://cadenaser.com/galicia/2026/12/30/galicia-entra-en-la-ola-epidemica-de-la-gripe-radio-galicia/",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://cadenaser.com/galicia/2026/12/30/galicia-entra-en-la-ola-epidemica-de-la-gripe-radio-galicia/",
+   "pregunta_foto_url": "https://images.pexels.com/photos/8413212/pexels-photo-8413212.jpeg?auto=compress&cs=tinysrgb&w=1000",
+   "orden_lectura": 6,
+   "foto_verificada": true,
+   "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
+   "tipo": "noticia",
+   "coincidencia_portadas": "«La ola epidémica de la gripe crece en Galicia»: portada de La Voz de Galicia"
+  },
+  {
+   "id": "2026-12-31-portadas-007",
+   "fecha": "2026-12-31",
+   "lugar": "Galicia",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "orden_portadas": 7,
+   "titular": "Temporal de mar en Galicia para despedir el año",
+   "resumen_corto": "Hay temporal de mar en Galicia para despedir el año. Las olas pueden llegar a ocho metros. Mejor no acercarse a la primera línea de costa.",
+   "resumen_largo": "La borrasca Eric trae viento fuerte y temporal de mar a Galicia y al Cantábrico. Las olas pueden llegar a seis u ocho metros en la costa norte. También lloverá y hará frío en Nochevieja. La recomendación es clara: no acercarse a playas, espigones ni paseos marítimos.",
+   "foto_url": "https://images.pexels.com/photos/6738962/pexels-photo-6738962.jpeg?auto=compress&cs=tinysrgb&w=1000",
+   "foto_credito": "Foto real de referencia de olas de temporal: Michael Goyberg en Pexels",
+   "pregunta": "¿Qué hay en la costa de Galicia para despedir el año?",
+   "opciones": [
+    "temporal de mar",
+    "calma total",
+    "nieve en la playa"
+   ],
+   "respuesta_correcta": "temporal de mar",
+   "fuente_nombre": "El País / AEMET",
+   "fuente_url": "https://elpais.com/el-tiempo/2026-12-31/el-tiempo-en-nochevieja-y-ano-nuevo-la-borrasca-eric-azotara-galicia-y-cantabrico.html",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://elpais.com/el-tiempo/2026-12-31/el-tiempo-en-nochevieja-y-ano-nuevo-la-borrasca-eric-azotara-galicia-y-cantabrico.html",
+   "pregunta_foto_url": "https://images.pexels.com/photos/6738962/pexels-photo-6738962.jpeg?auto=compress&cs=tinysrgb&w=1000",
+   "orden_lectura": 7,
+   "foto_verificada": true,
+   "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
+   "tipo": "noticia",
+   "coincidencia_portadas": "Tiempo de Nochevieja y Año Nuevo: tema coincidente en portadas del norte y nacionales"
+  },
+  {
    "id": "2026-12-31-coruna-001",
    "fecha": "2026-12-31",
    "lugar": "A Coruña",
@@ -8481,42 +8686,6 @@
    "tipo": "noticia"
   },
   {
-   "id": "2026-12-31-galicia-001",
-   "fecha": "2026-12-31",
-   "lugar": "Santiago de Compostela",
-   "ambito": "galicia",
-   "categoria": "Galicia",
-   "prioridad": 2,
-   "titular": "Hoy se abre la Puerta Santa de la Catedral de Santiago",
-   "resumen_corto": "Hoy, en Santiago de Compostela, se abre la Puerta Santa de la Catedral. La ceremonia es a las once y media de la mañana, en la plaza de la Quintana. Se podrá ver en directo en la TVG.",
-   "resumen_largo": "Hoy empieza el Año Santo en Santiago de Compostela. El arzobispo abrirá la Puerta Santa de la Catedral, en la plaza de la Quintana. La ceremonia será a las once y media de la mañana y se verá en la TVG. Desde mañana, los peregrinos podrán entrar por esa puerta. Quedará abierta todo el año 2027.",
-   "foto_url": "https://images.mnstatic.com/e6/bf/e6bf24751de2edbe96d38f86f5fa9c52.jpg",
-   "foto_credito": "Foto real de referencia; fuente: https://www.caminosantiagocompostela.com/es/news/camino-de-santiago-resumen-de-noticias-27-dic-2026/",
-   "pregunta": "¿Qué puerta se abre hoy en la Catedral de Santiago?",
-   "opciones": [
-    "la Puerta Santa",
-    "la puerta del mercado",
-    "la puerta del museo"
-   ],
-   "respuesta_correcta": "la Puerta Santa",
-   "fuente_nombre": "Catedral de Santiago",
-   "fuente_url": "https://catedraldesantiago.es/apertura-de-la-puerta-santa-e-inicio-del-ano-santo-compostelano-2027/",
-   "foto_tipo": "referencia_tema",
-   "foto_fuente_pagina": "https://catedraldesantiago.es/apertura-de-la-puerta-santa-e-inicio-del-ano-santo-compostelano-2027/",
-   "pregunta_foto_url": "https://images.mnstatic.com/e6/bf/e6bf24751de2edbe96d38f86f5fa9c52.jpg",
-   "orden_lectura": 77,
-   "foto_verificada": true,
-   "foto_verificacion": {
-    "fecha": "2026-12-31",
-    "metodo": "GET con Referer externo; status, content-type imagen, magic bytes y tamaño comprobados",
-    "http_status": 200,
-    "content_type": "image/jpeg",
-    "bytes": 600000,
-    "ok": true
-   },
-   "tipo": "noticia"
-  },
-  {
    "id": "2026-12-31-galicia-002",
    "fecha": "2026-12-31",
    "lugar": "Soutomaior",
@@ -10242,42 +10411,6 @@
     "ok": true
    },
    "pregunta_foto_url": "https://gcdiario.com/wp-content/uploads/2022/12/20221221114835.jpg",
-   "tipo": "noticia"
-  },
-  {
-   "id": "2026-12-31-espana-001",
-   "fecha": "2026-12-31",
-   "lugar": "Madrid",
-   "ambito": "espana",
-   "categoria": "España",
-   "prioridad": 3,
-   "titular": "Esta noche, las doce uvas con el reloj de la Puerta del Sol",
-   "resumen_corto": "Esta noche, en Madrid, el reloj de la Puerta del Sol dará las doce campanadas. Con cada campanada se come una uva de la suerte. Primero suenan los cuartos: con ellos aún no se come.",
-   "resumen_largo": "Esta noche despedimos el año con las doce uvas. El reloj de la Puerta del Sol, en Madrid, marcará la medianoche. Primero baja la bola y suenan los cuatro cuartos, con sonidos dobles. Después vienen las doce campanadas, una a una. Con cada campanada, una uva, para tener suerte en el año nuevo.",
-   "foto_url": "https://bicosshop.com/themes/bicosshop/assets/img/bicos-home-juguetes.webp",
-   "foto_credito": "Foto real de referencia; fuente: https://www.mundolapalma.es/2026/12/hospital-universitario-la-palma-recibe-visita-proyecto-solidario-juguetes-corazon.html",
-   "pregunta": "¿Qué se come con cada campanada de fin de año?",
-   "opciones": [
-    "una uva",
-    "una aceituna",
-    "un caramelo"
-   ],
-   "respuesta_correcta": "una uva",
-   "fuente_nombre": "Artículo 14",
-   "fuente_url": "https://www.articulo14.es/sociedad/como-distinguir-los-cuartos-de-las-campanadas-de-nochevieja-para-no-equivocarte-con-las-uvas-20261230.html",
-   "foto_tipo": "referencia_tema",
-   "foto_fuente_pagina": "https://www.articulo14.es/sociedad/como-distinguir-los-cuartos-de-las-campanadas-de-nochevieja-para-no-equivocarte-con-las-uvas-20261230.html",
-   "pregunta_foto_url": "https://bicosshop.com/themes/bicosshop/assets/img/bicos-home-juguetes.webp",
-   "orden_lectura": 126,
-   "foto_verificada": true,
-   "foto_verificacion": {
-    "fecha": "2026-12-31",
-    "metodo": "GET con Referer externo; status, content-type imagen, magic bytes y tamaño comprobados",
-    "http_status": 200,
-    "content_type": "image/webp",
-    "bytes": 88284,
-    "ok": true
-   },
    "tipo": "noticia"
   },
   {
@@ -14694,13 +14827,21 @@
  },
  "orden_bloques": [
   {
+   "prioridad": 0,
+   "categoria": "Portadas",
+   "ambitos": [
+    "portadas"
+   ],
+   "descripcion": "PRIMERO las 3 primeras noticias: coincidentes de portadas del día (lasportadas.es), categoria Portadas, orden_portadas 1-7, sin barajar. Después locales mezcladas con las restantes de portadas (dos locales, una de portadas)."
+  },
+  {
    "prioridad": 1,
    "categoria": "A Coruña",
    "ambitos": [
     "ciudad",
     "comarca"
    ],
-   "descripcion": "PRIMERO SIEMPRE: A Coruña ciudad y su comarca (Oleiros, Culleredo, Cambre, Arteixo, Sada, Betanzos, Abegondo, Bergondo, Carral, Paderne). La primera noticia de cada sesión sale de este bloque."
+   "descripcion": "Locales: A Coruña ciudad y comarca, tras las 3 de portadas y mezcladas con las restantes."
   },
   {
    "prioridad": 2,
@@ -14708,7 +14849,7 @@
    "ambitos": [
     "galicia"
    ],
-   "descripcion": "DESPUÉS: resto de Galicia."
+   "descripcion": "Después: resto de Galicia."
   },
   {
    "prioridad": 3,
@@ -14716,7 +14857,7 @@
    "ambitos": [
     "espana"
    ],
-   "descripcion": "AL FINAL y pocas: España. Nunca antes que A Coruña/comarca ni que Galicia."
+   "descripcion": "Al final y pocas: España."
   }
  ],
  "fotos": {
@@ -14763,5 +14904,24 @@
   "fotos_verificadas_hoy": 119,
   "fotos_url_comprobadas": 121,
   "publicacion": "GitHub Pages, feed.json + documento-maestro-contenidos.md"
+ },
+ "actualizacion_2026_12_31_portadas": {
+  "fuente": "https://www.lasportadas.es/ portadas 31/12/2026",
+  "incluidas": [
+   "Esta noche, las doce uvas con el reloj de la Puerta del Sol",
+   "Hoy se abre la Puerta Santa de la Catedral de Santiago",
+   "El euro cumple 25 años en nuestros bolsillos",
+   "Las pensiones suben un 3,5 % desde mañana",
+   "En enero suben el gas y algunos recibos de casa",
+   "La gripe crece en Galicia y la vacuna sigue hasta el 24 de enero",
+   "Temporal de mar en Galicia para despedir el año"
+  ],
+  "descartadas_por_duras": [
+   "Putin/Ucrania (ABC)",
+   "espías de Marruecos/Pegasus (ABC)",
+   "Trump y aliados latinoamericanos (La Razón)",
+   "Ceuta (El Mundo)",
+   "política de partidos/alcaldables (La Región, El Periódico)"
+  ]
  }
 }

@@ -301,8 +301,8 @@ body.reduce-motion .paper-cover{animation:none;transform:rotateY(-168deg);opacit
 /* ================= Datos originales ================= */
 const KEY='unratito_v1';
 const CATS=['Coruña','Galicia','España','Deporte','Cultura','Internacional','Música','Cine','Ciencia/Naturaleza','Tecnología','Familia'];
-const CAT_EMOJI={'Coruña':'🗼','Galicia':'🌿','España':'🌞','Deporte':'🚴','Cultura':'📖','Internacional':'🌍','Música':'🎵','Cine':'🎬','Ciencia/Naturaleza':'🐋','Tecnología':'💻','Familia':'👨‍👩‍👧'};
-const CAT_ARASAAC={'Coruña':'faro','Galicia':'gaita','España':'bandera','Deporte':'deporte','Cultura':'teatro','Internacional':'mundo','Música':'música','Cine':'cine','Ciencia/Naturaleza':'naturaleza','Tecnología':'ordenador','Familia':'familia'};
+const CAT_EMOJI={'Coruña':'🗼','Galicia':'🌿','España':'🌞','Deporte':'🚴','Cultura':'📖','Internacional':'🌍','Música':'🎵','Cine':'🎬','Ciencia/Naturaleza':'🐋','Tecnología':'💻','Familia':'👨‍👩‍👧','Portadas':'📰'};
+const CAT_ARASAAC={'Coruña':'faro','Galicia':'gaita','España':'bandera','Deporte':'deporte','Cultura':'teatro','Internacional':'mundo','Música':'música','Cine':'cine','Ciencia/Naturaleza':'naturaleza','Tecnología':'ordenador','Familia':'familia','Portadas':'periódico'};
 const bank=[
 ['Coruña','Patrimonio','🗼','La Torre de Hércules mira al mar en A Coruña','Es un faro construido por los romanos. Todavía funciona. Es Patrimonio de la Humanidad.','¿Qué es la Torre de Hércules?','Un faro','Un puente','Un mercado'],
 ['Galicia','Letras','📖','El 17 de mayo es el Día das Letras Galegas','Galicia celebra su lengua y sus escritores. La primera vez, en 1963, se dedicó a Rosalía de Castro.','¿A quién se dedicó el primero?','Rosalía de Castro','Cervantes','Picasso'],
@@ -758,6 +758,7 @@ const FEED_CAT={'A Coruña':'Coruña','Coruña':'Coruña','Galicia':'Galicia','E
    la categoría no se reconoce. */
 function feedCat(x){
  const c=norm(cleanText(x&&x.categoria));
+ if(c.includes('portada'))return 'Portadas'; /* coincidentes de portadas del día (lasportadas.es): abren la sesión, ver pickFeedNews */
  if(/coruna|comarca|local/.test(c))return 'Coruña';
  if(c.includes('galicia'))return 'Galicia';
  if(c.includes('espana'))return 'España';
@@ -777,7 +778,7 @@ function feedItem(x){
  const c=feedCat(x);
  const ref=refPhoto(cleanText(x.lugar)+' '+t+' '+corto,c); /* foto real del lugar/tema si foto_url es null o falla: todas las noticias llevan foto */
  return{id:'f'+String(x.id||norm(t).replace(/[^a-z0-9]/g,'').slice(0,40)),feed:true,c,t,r:completo||largo,rCorto:corto,rMedio:medio,rLargo:largo,rCompleto:completo,
-  img:safeImg(x.foto_url)||ref,ref,e:CAT_EMOJI[c],s:'',url:safeUrl(x.fuente_url||x.url||x.enlace||x.link),q,opts,ans,prio:{'Coruña':1,'Galicia':2,'España':3,'Deporte':4}[c]||5,lugar:cleanText(x.lugar)};/* la prioridad la manda la categoría, no el campo prioridad del feed: una copia sin sincronizar puede traerlo ausente o cambiado y entonces deportes salía al principio */
+  img:safeImg(x.foto_url)||ref,ref,e:CAT_EMOJI[c],s:'',url:safeUrl(x.fuente_url||x.url||x.enlace||x.link),q,opts,ans,prio:{'Coruña':1,'Galicia':2,'España':3,'Deporte':4}[c]||5,ordenPortadas:Number(x.orden_portadas)||99,lugar:cleanText(x.lugar)};/* la prioridad la manda la categoría, no el campo prioridad del feed: una copia sin sincronizar puede traerlo ausente o cambiado y entonces deportes salía al principio */
 }
 /* Arranque local garantizado: el enlace público del feed responde 403 al
    fetch desde otro origen (visor Muse incluido, sin CORS), así que en el
@@ -1063,9 +1064,31 @@ function recycleTopBlock(pool,seen,keyOf,levelOf){
  return seen.filter(k=>!topKeys.has(k));
 }
 function pickFeedNews(first){
+ /* Orden Jesús 31/12/2026: las coincidentes de portadas del día
+    (categoria Portadas, orden_portadas 1-7, nunca barajadas) abren la
+    sesión: las 3 primeras noticias son de portadas y después las
+    locales de siempre (A Coruña > Galicia > España) mezcladas con las
+    restantes de portadas, dos locales y una de portadas, también en
+    rondas siguientes. Sin portadas, orden local de siempre. */
  let seen=Array.isArray(D.seenFeed)?D.seenFeed:[];
- if(first)seen=recycleTopBlock(feedNews,seen,n=>n.id,n=>n.prio);
- const out=priorityBlocks(shuffle(feedNews),seen,n=>n.id,n=>n.prio,D.cfg.num);
+ const portadas=feedNews.filter(n=>n.c==='Portadas').sort((a,b)=>a.ordenPortadas-b.ordenPortadas);
+ const resto=feedNews.filter(n=>n.c!=='Portadas');
+ if(first){
+  seen=recycleTopBlock(resto,seen,n=>n.id,n=>n.prio);
+  const pids=new Set(portadas.map(n=>n.id));
+  if(portadas.length&&portadas.every(n=>seen.includes(n.id)))seen=seen.filter(id=>!pids.has(id)); /* portadas nuevas del día: vuelven a abrir */
+ }
+ const seenSet=new Set(seen);
+ const pPend=portadas.filter(n=>!seenSet.has(n.id));
+ const locales=priorityBlocks(shuffle(resto),seen,n=>n.id,n=>n.prio,Math.max(D.cfg.num,12));
+ const out=[];
+ if(first)out.push(...pPend.splice(0,3));
+ let li=0;
+ while(out.length<D.cfg.num&&(li<locales.length||pPend.length)){
+  for(let k=0;k<2&&out.length<D.cfg.num&&li<locales.length;k++)out.push(locales[li++]);
+  if(out.length<D.cfg.num&&pPend.length)out.push(pPend.shift());
+  if(li>=locales.length&&pPend.length&&out.length<D.cfg.num)out.push(pPend.shift());
+ }
  const chosen=out.map(n=>n.id);
  D.seenFeed=[...seen.filter(id=>!chosen.includes(id)),...chosen].slice(-600);
  save();
