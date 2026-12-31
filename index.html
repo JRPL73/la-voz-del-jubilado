@@ -2058,7 +2058,7 @@ hint:'Indice : {x}',
  mArtist:'Qui chantait « {x} » ?',mTitle:'Quelle chanson chantait {x} ?',mHint:'C’est une chanson de vos 20 ans environ.',mExplain:'« {t} » est de {a}, vers {y}, quand vous aviez environ 20 ans.'}};
 const ag=()=>AG_T[D.cfg.lang]||AG_T.es;
 const localeCode=()=>(LANGS.find(l=>l[0]===D.cfg.lang)||LANGS[0])[2];
-const nOpts=lv=>[2,3,4][lv];
+const nOpts=lv=>[2,3,3][lv]; /* máximo 3 opciones por pregunta (Jesús, 2026-12-31) */
 const pickOne=a=>a[Math.floor(Math.random()*a.length)];
 /* Icono + nombre en cada respuesta: ayuda a leer, no es decoración.
    En modo ARASAAC el término (en español) busca el pictograma. */
@@ -2109,6 +2109,7 @@ function optIcon(label,fb){
  return fb||['▸',null];
 }
 function mkOpts(answer,distractors,count,fb){
+ count=Math.min(3,Math.max(1,count||3)); /* nunca más de 3 opciones, la correcta siempre entre ellas */
  const seen=new Set(),list=[];
  for(const label of shuffle([answer,...shuffle(distractors.filter(d=>norm(d)!==norm(answer)))])){
   const k=norm(label);if(seen.has(k))continue;seen.add(k);
@@ -3075,7 +3076,7 @@ function adultRound(type,n,lv,x){
   if(kind==='odd'){
    const set=pickOne(SOBRA[lang]);
    const opts=shuffle([...set[0],set[1]]).map(cap);
-   return R(type,'🔤','letra',L.pOdd,null,cap(set[1]),set[0].map(cap),Math.min(4,opts.length),L.pHint,
+   return R(type,'🔤','letra',L.pOdd,null,cap(set[1]),set[0].map(cap),Math.min(3,opts.length),L.pHint,
     fmt(L.pExplainOdd,{x:set[1],y:set[0].join(', ')+' ('+set[2]+')'}),fb,'');
   }
   const word=pickOne(ESCONDIDA[lang]);
