@@ -194,9 +194,6 @@ button.listenbtn:active{transform:translateX(-50%) scale(.96)}
 button.installbtn{border-color:var(--amber);background:#fff3dc;color:var(--ink)}
 button.installbtn:hover{background:#ffe9c4}
 .installhint{font-size:.88rem;margin:2px 0 0;color:var(--green2)}
-#splashInstall{display:flex;flex-direction:column;align-items:center;gap:2px;width:min(92vw,30rem)}
-#splashInstall button.installbtn{width:min(92vw,24rem)}
-#splashInstall:empty{display:none}
 .installsteps{text-align:left;font-size:1.05rem;line-height:1.45}
 .installsteps li{margin:14px 0}
 .installsteps .stepico{font-size:1.6rem;vertical-align:middle;margin-right:8px}
@@ -298,7 +295,7 @@ body.reduce-motion .paper-cover{animation:none;transform:rotateY(-168deg);opacit
 </header>
 <main id="m" aria-live="polite"></main>
 <div id="overlayRoot"></div>
-<div id="splash" data-a="splash" role="button" aria-label="La Voz del Jubilado. Toque para entrar"><div class="cover-stage" aria-hidden="true"><div class="paper"><div class="paper-spread"><span class="paper-title">La Voz del Jubilado</span><span class="rule"></span><img src="fotos/portada-monte-san-pedro.webp" data-ref="fotos/foto-001.webp" onerror="window.imgFallback&&imgFallback(this)" alt=""><div class="paper-two"><div class="paper-cols"></div><div class="paper-cols"></div></div></div><div class="paper-cover"><span class="edition"><span>A Coruña · Galicia</span><span id="splashDate"></span><span>Edición del Jubilado</span></span><span class="paper-title">La Voz del Jubilado</span><span class="rule"></span><img class="splashphoto" src="fotos/portada-monte-san-pedro.webp" data-ref="fotos/foto-001.webp" onerror="window.imgFallback&&imgFallback(this)" alt=""><span class="paper-headline">Noticias cercanas, con calma</span><div class="paper-cols"></div></div></div></div><span id="splashTap" class="cover-hint">Toque para empezar</span><div id="splashInstall"></div></div>
+<div id="splash" data-a="splash" role="button" aria-label="La Voz del Jubilado. Toque para entrar"><div class="cover-stage" aria-hidden="true"><div class="paper"><div class="paper-spread"><span class="paper-title">La Voz del Jubilado</span><span class="rule"></span><img src="fotos/portada-monte-san-pedro.webp" data-ref="fotos/foto-001.webp" onerror="window.imgFallback&&imgFallback(this)" alt=""><div class="paper-two"><div class="paper-cols"></div><div class="paper-cols"></div></div></div><div class="paper-cover"><span class="edition"><span>A Coruña · Galicia</span><span id="splashDate"></span><span>Edición del Jubilado</span></span><span class="paper-title">La Voz del Jubilado</span><span class="rule"></span><img class="splashphoto" src="fotos/portada-monte-san-pedro.webp" data-ref="fotos/foto-001.webp" onerror="window.imgFallback&&imgFallback(this)" alt=""><span class="paper-headline">Noticias cercanas, con calma</span><div class="paper-cols"></div></div></div></div><span id="splashTap" class="cover-hint">Toque para empezar</span></div>
 <script>
 "use strict";
 /* ================= Datos originales ================= */
@@ -1131,7 +1128,6 @@ function applyLook(){
  const b=document.body;
  b.className='theme-'+THEMES[D.cfg.theme]+(D.cfg.playwrite?' playwrite':'')+(D.cfg.upper?' upper':'')+(D.cfg.spacing?' spacing':'')+(D.cfg.contrast?' contrast':'')+(D.cfg.motion?' reduce-motion':'');
  const st=$('#splashTap');if(st)st.textContent=t().tap;
- const si=$('#splashInstall');if(si)si.innerHTML=installBtnHTML(); /* instalar, en el splash; si ya está instalada, no sale */
  const sd=$('#splashDate');if(sd)sd.textContent=new Date().toLocaleDateString((LANGS.find(l=>l[0]===D.cfg.lang)||LANGS[0])[2],{weekday:'long',day:'numeric',month:'long',year:'numeric'});
  const fr=$('#fontRange');if(fr)fr.value=D.cfg.font;
  watchPhotos();
@@ -1224,7 +1220,7 @@ fr:{btn:'📲 Installer sur le téléphone',hint:'Crée une icône sur l’écra
 const installT=()=>INSTALL_T[D.cfg.lang]||INSTALL_T.es;
 let deferredInstall=null,installedFlag=false;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e});
-addEventListener('appinstalled',()=>{deferredInstall=null;installedFlag=true;const si=document.querySelector('#splashInstall');if(si)si.innerHTML=''});
+addEventListener('appinstalled',()=>{deferredInstall=null;installedFlag=true;});
 const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: minimal-ui)').matches||navigator.standalone===true;
 function installBtnHTML(){ /* solo en el splash; si ya está instalada en este móvil, no se ofrece */
  if(installedFlag||isStandalone())return '';
