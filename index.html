@@ -69,7 +69,7 @@ button.scan-focus{outline:6px solid var(--amber);outline-offset:3px}
 .fade{animation:fadein .45s ease}
 .iconbtn{min-width:60px;min-height:60px;padding:6px 10px;font-size:1.25rem;border-radius:16px}
 .pill{background:var(--soft);border:3px solid var(--green);color:var(--green2);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
-#sectionPill{display:inline-flex;align-items:center;min-height:54px;max-width:42vw;padding:4px 14px;border:3px solid var(--green);border-radius:16px;background:var(--soft);color:var(--green2);font-weight:700;font-size:1.05rem;line-height:1.15;overflow-wrap:anywhere}
+#sectionPill{display:inline-flex;align-items:center;min-height:54px;max-width:42vw;padding:4px 14px;border:3px solid var(--green);border-radius:16px;background:var(--soft);color:var(--green2);font-weight:700;font-size:1.05rem;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #m .card .catplate,#m .card .gametitle,#m .card .videobar{display:none!important}/* el epígrafe va arriba, en la cabecera, como en el APK: no se repite dentro de la tarjeta y se gana altura */
 h1{font-size:1.55rem;line-height:1.3;margin:.35em 0}
 h2{font-size:1.3rem;margin:.4em 0}
@@ -319,7 +319,7 @@ body.reduce-motion .paper-cover{animation:none;transform:rotateY(-168deg);opacit
 </head>
 <body>
 <header>
- <span id="sectionPill" aria-live="polite">🌿 Jubilado</span>
+ <span id="sectionPill" aria-live="polite">JUBILADO</span>
  <span class="sp"></span>
  <label class="fontctl" title="Tamaño de letra"><span class="a-small" aria-hidden="true">A</span><input type="range" id="fontRange" min="0" max="2" step="1" value="1" aria-label="Tamaño de letra"><span class="a-big" aria-hidden="true">A</span></label>
  <button class="iconbtn" id="navSettings" data-a="settings" aria-label="Ajustes">⚙️</button>
@@ -1202,10 +1202,36 @@ const firstSongPending=()=>!!(ses&&!ses.preview&&D.cfg.songs&&!firstSongShown);
    por CSS para no repetirlo. Si una pantalla no trae epígrafe, se
    conserva el último. */
 let lastSection='';
+/* Arriba, una sola palabra (PREGUNTA, LUGARES, PORTADAS, CORUÑA,
+   AGENDA…): el epígrafe de la tarjeta puede ser largo («Pregunta
+   del vídeo», «Galicia y A Coruña», el título de la mini-app) y en
+   el menú superior solo cabe y solo debe verse una palabra. */
+function oneWordSection(txt){
+ const limpio=String(txt||'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ if(!limpio)return '';
+ const palabras=limpio.split(' ');
+ const clave=w=>w.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const busca=(re)=>palabras.find(w=>re.test(clave(w)));
+ let w=busca(/^(pregunta|question|pergunta|galdera)$/)
+  ||busca(/^(cancion|song|canco|abestia|cancao|chanson)$/)
+  ||busca(/^(video|videos)$/)
+  ||busca(/^(mesa|compra|pasos|sitio|veo|memory)$/)
+  ||busca(/^(foto|photo)$/);
+ if(w)return w.toLocaleUpperCase('es');
+ if(palabras.some(x=>/^(despues|despois|next|despres|gero|depois|apres)$/.test(clave(x))))
+  return palabras[palabras.length-1].toLocaleUpperCase('es');
+ if(palabras.some(x=>/^descans/.test(clave(x))))return 'DESCANSO';
+ const vacias=new Set(['el','la','los','las','un','una','unos','unas','de','del','en','y','e','i','et','a','ao','os','as','o','que','es','hoy','hoxe','what','is','today','quin','zer','quel','eta','l','the','an','of','do','da','dos','das','um','uma','le','les','du','des','au','aux','sur','una','unha','unhas','uns','o','a']);
+ w=palabras.find(x=>!vacias.has(clave(x)))||palabras[0];
+ return w.toLocaleUpperCase('es');
+}
 function syncSection(){
  const el=document.querySelector('#m .miniappbar')||document.querySelector('#m .card .catplate')||document.querySelector('#m .card .gametitle')||document.querySelector('#m .card .videobar');
- if(el){const c=el.cloneNode(true);c.querySelectorAll('.picto,img,.star').forEach(n=>n.remove());const txt=(c.textContent||'').replace(/\s+/g,' ').trim();if(txt)lastSection=txt}
+ if(el){const c=el.cloneNode(true);c.querySelectorAll('.picto,img,.star').forEach(n=>n.remove());const txt=oneWordSection(c.textContent);if(txt)lastSection=txt}
  const pill=$('#sectionPill');if(pill&&lastSection)pill.textContent=lastSection;
+ /* la barra de la mini-app tapa la cabecera: también una palabra */
+ const bar=document.querySelector('#m .miniappbar span');
+ if(bar&&lastSection&&bar.textContent!==lastSection)bar.textContent=lastSection;
 }
 function applyLook(){
  document.documentElement.lang=D.cfg.lang;
