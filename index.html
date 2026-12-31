@@ -132,7 +132,7 @@ div.pic img{width:min(38vh,70%);height:88%;object-fit:contain}
 .cards .picto{width:64px;height:64px;font-size:2.6rem}
 .cards img.photo{width:100%;height:4.2rem;object-fit:cover;border-radius:10px}
 .cards button.ok{background:var(--green);color:#fff}
-#splash{position:fixed;inset:0;z-index:20;width:100%;border:0;border-radius:0;background:#fff;color:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px 18px;text-align:center;cursor:pointer}
+#splash{position:fixed;inset:0;z-index:20;width:100%;border:0;border-radius:0;background:#fff;color:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px 18px calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;cursor:pointer;overflow:auto}
 #splash .edition{font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#444;border-top:3px double #1a1a1a;border-bottom:1px solid #1a1a1a;padding:8px 6px;width:min(92vw,44rem);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 #splash .masthead,.masthead{font-family:"UnifrakturCook","UnifrakturMaguntia","Old English Text MT",Georgia,serif;font-weight:700;color:#d81e3a;line-height:1.02;letter-spacing:.01em}
 #splash .masthead{font-size:clamp(2.9rem,11vw,6.4rem);max-width:97vw;text-wrap:balance}
@@ -193,6 +193,9 @@ button.listenbtn:active{transform:translateX(-50%) scale(.96)}
 button.installbtn{border-color:var(--amber);background:#fff3dc;color:var(--ink)}
 button.installbtn:hover{background:#ffe9c4}
 .installhint{font-size:.88rem;margin:2px 0 0;color:var(--green2)}
+#splashInstall{display:flex;flex-direction:column;align-items:center;gap:2px;width:min(92vw,30rem)}
+#splashInstall button.installbtn{width:min(92vw,24rem)}
+#splashInstall:empty{display:none}
 .installsteps{text-align:left;font-size:1.05rem;line-height:1.45}
 .installsteps li{margin:14px 0}
 .installsteps .stepico{font-size:1.6rem;vertical-align:middle;margin-right:8px}
@@ -224,7 +227,8 @@ body.newsfull{overflow:hidden}
 .newsnotice{background:#fff3dc;border:3px solid var(--amber);border-radius:18px;padding:14px 16px;font-weight:700;margin:0 auto 12px;max-width:48rem;text-align:left}
 #splash .rule{width:min(92vw,44rem);border-top:4px solid #1a1a1a;border-bottom:1px solid #1a1a1a;height:5px}
 #splash .tagline{font-family:Georgia,serif;font-style:italic;font-size:1.05rem;color:#333;max-width:88vw}
-#splash .tap{display:inline-block;background:#d81e3a;color:#fff;font-weight:700;font-size:1.15rem;border-radius:999px;padding:14px 34px;min-height:64px;animation:pulse 1.8s ease-in-out infinite}
+#splash .tap{background:none;border:0;padding:0;min-height:64px;cursor:pointer}
+#splash .tap span{display:inline-block;background:#d81e3a;color:#fff;font-weight:700;font-size:1.15rem;border-radius:999px;padding:14px 34px;animation:pulse 1.8s ease-in-out infinite}
 .videobar{display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(90deg,#e7f4ec,#fff3dc,#e7f4ec);border:3px solid #d9b45b;border-radius:24px;padding:10px 18px;font-weight:700;color:var(--green2);margin:4px 0 12px;animation:pulse 1.6s ease 1}
 .videobar .star{font-size:1.4rem}
 .card.video{border:3px solid #d9b45b}
@@ -264,7 +268,7 @@ body.newsfull{overflow:hidden}
 </header>
 <main id="m" aria-live="polite"></main>
 <div id="overlayRoot"></div>
-<button id="splash" data-a="splash" aria-label="La Voz del Jubilado. Toque para empezar"><span class="edition"><span>A Coruña · Galicia</span><span id="splashDate"></span><span>Edición del Jubilado</span></span><span class="masthead">La Voz del Jubilado</span><span class="rule" aria-hidden="true"></span><img class="splashphoto" src="fotos/portada-monte-san-pedro.webp" data-ref="fotos/foto-001.webp" onerror="window.imgFallback&&imgFallback(this)" alt="A Coruña y el mar desde el Monte de San Pedro"><span class="tagline" id="splashSub">Noticias cercanas y juegos con calma</span><span class="tap" id="splashTap">Toque para empezar</span></button>
+<div id="splash" data-a="splash"><span class="edition"><span>A Coruña · Galicia</span><span id="splashDate"></span><span>Edición del Jubilado</span></span><span class="masthead">La Voz del Jubilado</span><span class="rule" aria-hidden="true"></span><img class="splashphoto" src="fotos/portada-monte-san-pedro.webp" data-ref="fotos/foto-001.webp" onerror="window.imgFallback&&imgFallback(this)" alt="A Coruña y el mar desde el Monte de San Pedro"><button class="tap" data-a="splash"><span id="splashTap">Toque para empezar</span></button><div id="splashInstall"></div></div>
 <script>
 "use strict";
 /* ================= Datos originales ================= */
@@ -387,7 +391,7 @@ const cleanStoredNews=()=>{for(const list of[D.live,D.news])if(Array.isArray(lis
 
 /* ================= Estado ================= */
 const order=p=>[...new Set([...(Array.isArray(p)?p:[]),...CATS])].filter(c=>CATS.includes(c)&&c!=='Familia');
-const def=()=>({cfg:{num:5,rest:10,font:1,sound:true,slow:true,lvl:0,max:2,pin:'1234',online:true,len:1,age:null,stars:null,lang:'es',upper:false,playwrite:false,pictos:false,theme:0,spacing:false,contrast:false,motion:false,voice:true,voiceRate:0,textFb:false,scanning:false,fixedLevel:-1,video:true,videoEvery:10,rtvg:true,rtvgEvery:7,songs:true,songEvery:5},level:0,videoCount:0,videoIdx:0,rtvgCount:0,rtvgIdx:0,songCount:0,pendingRewards:[],lastSongId:'',recentSongs:[],off:[],bad:'guerra, accidente, muert, crimen, asesin, violencia, tragedia, incendio, atentado',localWords:'A Coruña, Coruña, coruñés, coruñesa, Riazor, Torre de Hércules, María Pita, Orzán, Mesoiro, Culleredo, Cambre, Oleiros, Arteixo, Carballo, Ferrol, Santiago, Vigo, Ourense, Lugo, Pontevedra, Galicia, galego, galega, Xunta, España, español, española',news:bank,log:[],live:[],hidden:[],seenNews:[],seenFeed:[],seenLugares:[],seenFeedItems:[],localidad:'A Coruña',when:0,feeds:FEEDS,feedsMig:4,feedStats:[],prioMig:4,prio:order(['Coruña','Galicia','España','Deporte','Cultura','Tecnología','Ciencia/Naturaleza','Música','Cine','Internacional'])});
+const def=()=>({cfg:{num:5,rest:10,font:1,sound:true,slow:true,lvl:0,max:2,pin:'1234',online:true,len:0,age:null,stars:1,lang:'es',upper:false,playwrite:false,pictos:false,theme:0,spacing:false,contrast:false,motion:false,voice:true,voiceRate:0,textFb:false,scanning:false,fixedLevel:-1,video:true,videoEvery:10,rtvg:true,rtvgEvery:7,songs:true,songEvery:5},level:0,videoCount:0,videoIdx:0,rtvgCount:0,rtvgIdx:0,songCount:0,pendingRewards:[],lastSongId:'',recentSongs:[],off:[],bad:'guerra, accidente, muert, crimen, asesin, violencia, tragedia, incendio, atentado',localWords:'A Coruña, Coruña, coruñés, coruñesa, Riazor, Torre de Hércules, María Pita, Orzán, Mesoiro, Culleredo, Cambre, Oleiros, Arteixo, Carballo, Ferrol, Santiago, Vigo, Ourense, Lugo, Pontevedra, Galicia, galego, galega, Xunta, España, español, española',news:bank,log:[],live:[],hidden:[],seenNews:[],seenFeed:[],seenLugares:[],seenFeedItems:[],localidad:'A Coruña',when:0,feeds:FEEDS,feedsMig:4,feedStats:[],prioMig:4,prio:order(['Coruña','Galicia','España','Deporte','Cultura','Tecnología','Ciencia/Naturaleza','Música','Cine','Internacional'])});
 let D=def(),warn='';
 try{const x=JSON.parse(localStorage.getItem(KEY));if(x){D={...D,...x,cfg:{...D.cfg,...x.cfg}};D.prio=order(x.prio);if(typeof x.prioMig!=='number')D.prioMig=0;if(!(D.feedsMig>=3)){const have=String(D.feeds||''),add=FEEDS.split('\n').filter(l=>!have.includes(l.split('|')[1]));if(add.length){D.feeds=(have?have.replace(/\n+$/,'')+'\n':'')+add.join('\n');D.when=0}D.feedsMig=3}if(!(D.feedsMig>=4)){const have=String(D.feeds||''),add=FEEDS.split('\n').filter(l=>/(cope|ondacero)\.es/.test(l)&&!have.includes(l.split('|')[1]));if(add.length){D.feeds=(have?have.replace(/\n+$/,'')+'\n':'')+add.join('\n');D.when=0}D.feedsMig=4}/* COPE y Onda Cero (solo texto) una sola vez a quien ya tenía la app; si luego se borran en el panel, no vuelven */if(!(D.prioMig>=1)){const head=['Coruña','Galicia','España'];D.prio=[...head,...D.prio.filter(c=>!head.includes(c)&&c!=='Internacional'),'Internacional'];D.prioMig=1}/* prioridad geográfica: Coruña > Galicia > España > temas > mundo (Internacional al final); luego el cuidador puede reordenar en el panel */if(!(D.prioMig>=2)){const head=['Coruña','Galicia','España','Deporte'];D.prio=[...head,...D.prio.filter(c=>!head.includes(c)&&c!=='Internacional'),'Internacional'];D.prioMig=2}/* bloques por prioridad: Coruña > Galicia > España > Deportes > Mundo/cultura; luego el cuidador puede reordenar en el panel */if(!(D.prioMig>=3)){const head=['Coruña','Galicia','España','Deporte'];D.prio=[...head,...D.prio.filter(c=>!head.includes(c)&&c!=='Internacional'),'Internacional'];D.off=(Array.isArray(D.off)?D.off:[]).filter(c=>c!=='Coruña'&&c!=='Galicia');D.seenFeed=[];D.seenNews=[];D.prioMig=3}/* deportes salían al principio: el historial de sesiones anteriores ya había consumido Coruña/Galicia/España sin ver. Una sola vez se restablece la cabecera geográfica, se reactivan Coruña y Galicia si estaban apagadas y se reinicia SOLO el historial de noticias vistas; ajustes, feeds, palabras locales, noticias familiares y registro del cuidador quedan intactos. Después el cuidador puede reordenar/apagar en el panel como siempre */if(!(D.prioMig>=4)){const head=['Coruña','Galicia','España','Deporte'];D.prio=[...head,...D.prio.filter(c=>!head.includes(c)&&c!=='Internacional'),'Internacional'];D.off=(Array.isArray(D.off)?D.off:[]).filter(c=>c!=='Coruña'&&c!=='Galicia');D.seenFeed=[];D.seenNews=[];D.when=0;D.prioMig=4}/* feed v3 local-first (68 A Coruña/comarca, 36 Galicia, 8 España): España salía antes que lo local. Una sola vez se restablece la cabecera Coruña > Galicia > España, se reactivan Coruña y Galicia si estaban apagadas y se reinicia SOLO el historial de vistas, para que la sesión abra por A Coruña y comarca; ajustes y demás quedan intactos *//* añade una sola vez los periódicos nuevos a quien ya tenía la app; si luego se borra uno en el panel, no vuelve */if(typeof D.localWords!=='string')D.localWords=def().localWords;if(x.cfg&&x.cfg.len===undefined)D.when=0;
  if(!x.prio){D.feeds=[...new Set([...FEEDS.split('\n'),...String(D.feeds).split('\n').filter(l=>!(l.startsWith('España|')&&l.includes('/cultura/')))])].join('\n');D.live=[];D.when=0;D.news=D.news.map(n=>n.id==='b0'?{...n,c:'Coruña',s:'Patrimonio'}:n)}}}catch(e){}
@@ -1081,7 +1085,14 @@ const t=()=>T[D.cfg.lang]||T.es;
 const fmt=(s,o)=>String(s).replace(/\{(\w+)\}/g,(_,k)=>o[k]);
 const catName=c=>c==='Tecnología'?({es:'Tecnología',gl:'Tecnoloxía',en:'Technology',ca:'Tecnologia',eu:'Teknologia',pt:'Tecnologia',fr:'Technologie'}[D.cfg.lang]||'Tecnología'):(t().cats[c]||c);
 const btn=(a,txt,v='',c='')=>`<button class="${c}" data-a="${a}" data-v="${esc(v)}">${txt}</button>`;
-let ses=null,G=null,roundSeq=0,newsPair=0,slotWasVideo=false,miniAppSlotCount=0,expanded=null,expandedMode='text',expandedNotice=false,say='',help='',ac=null,auth=false,editId=null,roundNo=0,sessionStart=Date.now(),lastRest=Date.now(),autoTimer=null,revealTimer=null,scanTimer=null,scanIdx=-1,currentSpeech=null,speechSeq=0;
+let ses=null,G=null,roundSeq=0,newsPair=0,slotWasVideo=false,miniAppSlotCount=0,firstSongShown=false,expanded=null,expandedMode='text',expandedNotice=false,say='',help='',ac=null,auth=false,editId=null,roundNo=0,sessionStart=Date.now(),lastRest=Date.now(),autoTimer=null,revealTimer=null,scanTimer=null,scanIdx=-1,currentSpeech=null,speechSeq=0;
+/* La primera canción de YouTube de cada sesión va siempre en la sexta
+   página, contando la portada: 1 portada → 2 noticia → 3 su pregunta →
+   4 noticia → 5 su pregunta → 6 canción. Es decir, ocupa el primer
+   hueco del bucle (showSlot), sea cual sea el contador guardado, el
+   feed o la rotación de actividades/mini-apps. Si el cuidador apaga
+   las canciones en ajustes, no sale. */
+const firstSongPending=()=>!!(ses&&!ses.preview&&D.cfg.songs&&!firstSongShown);
 
 /* ================= Aspecto ================= */
 function applyLook(){
@@ -1089,8 +1100,8 @@ function applyLook(){
  document.documentElement.style.setProperty('--fs',[19,23,28][D.cfg.font]+'px');
  const b=document.body;
  b.className='theme-'+THEMES[D.cfg.theme]+(D.cfg.playwrite?' playwrite':'')+(D.cfg.upper?' upper':'')+(D.cfg.spacing?' spacing':'')+(D.cfg.contrast?' contrast':'')+(D.cfg.motion?' reduce-motion':'');
- const ss=$('#splashSub');if(ss)ss.textContent=t().sub;
  const st=$('#splashTap');if(st)st.textContent=t().tap;
+ const si=$('#splashInstall');if(si)si.innerHTML=installBtnHTML(); /* instalar, en el splash; si ya está instalada, no sale */
  const sd=$('#splashDate');if(sd)sd.textContent=new Date().toLocaleDateString((LANGS.find(l=>l[0]===D.cfg.lang)||LANGS[0])[2],{weekday:'long',day:'numeric',month:'long',year:'numeric'});
  const fr=$('#fontRange');if(fr)fr.value=D.cfg.font;
  watchPhotos();
@@ -1181,14 +1192,14 @@ eu:{btn:'📲 Mugikorrean instalatu',hint:'Ikono bat sortzen du hasiera-pantaila
 pt:{btn:'📲 Instalar no telemóvel',hint:'Cria um ícone no ecrã inicial para entrar com um toque.',installed:'✅ Já está instalada neste telemóvel.',title:'📲 Instalar no telemóvel',intro:'Assim fica um ícone de La Voz del Jubilado no ecrã inicial, como mais uma aplicação:',android:['Toque nos três pontos ⋮ em cima à direita, no Chrome.','Toque em «Adicionar ao ecrã inicial» ou «Instalar aplicação».','Toque em «Adicionar» ou «Instalar» para confirmar.'],ios:['Toque no botão Partilhar, em baixo no Safari.','Toque em «Adicionar ao ecrã inicial».','Toque em «Adicionar» para confirmar.'],note:'Se não vir essas opções, abra este mesmo endereço no Chrome e repita estes passos.'},
 fr:{btn:'📲 Installer sur le téléphone',hint:'Crée une icône sur l’écran d’accueil pour entrer d’un toucher.',installed:'✅ Déjà installée sur ce téléphone.',title:'📲 Installer sur le téléphone',intro:'Une icône de La Voz del Jubilado restera sur l’écran d’accueil, comme une application de plus :',android:['Touchez les trois points ⋮ en haut à droite, dans Chrome.','Touchez « Ajouter à l’écran d’accueil » ou « Installer l’application ».','Touchez « Ajouter » ou « Installer » pour confirmer.'],ios:['Touchez le bouton Partager, en bas de Safari.','Touchez « Sur l’écran d’accueil ».','Touchez « Ajouter » pour confirmer.'],note:'Si vous ne voyez pas ces options, ouvrez cette même adresse dans Chrome et répétez ces étapes.'}};
 const installT=()=>INSTALL_T[D.cfg.lang]||INSTALL_T.es;
-let deferredInstall=null;
+let deferredInstall=null,installedFlag=false;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e});
-addEventListener('appinstalled',()=>{deferredInstall=null;const b=document.querySelector('[data-a="install"]');if(b){b.textContent=installT().installed;b.disabled=true}});
+addEventListener('appinstalled',()=>{deferredInstall=null;installedFlag=true;const si=document.querySelector('#splashInstall');if(si)si.innerHTML=''});
 const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: minimal-ui)').matches||navigator.standalone===true;
-function installBtnHTML(){
+function installBtnHTML(){ /* solo en el splash; si ya está instalada en este móvil, no se ofrece */
+ if(installedFlag||isStandalone())return '';
  const L=installT();
- if(isStandalone())return `<p class="msg">${esc(L.installed)}</p>`;
- return `<div class="row">${btn('install',L.btn,'','installbtn')}</div><p class="installhint">${esc(L.hint)}</p>`;
+ return `${btn('install',L.btn,'','installbtn')}<p class="installhint">${esc(L.hint)}</p>`;
 }
 function openInstallHelp(){
  const L=installT();
@@ -1224,18 +1235,11 @@ async function setupManifestFallback(){
 
 /* ================= Bucle sin fin ================= */
 function home(){
+ if(document.querySelector('#splash'))return; /* aún en el splash: no arrancar detrás */
  roundSeq++; /* cancela una ronda que estuviera esperando noticias nuevas */
  exitVideoFull();exitNewsFull();stopSpeech();unloadMiniFrame();
  recordRound();ses=null;G=null;expanded=null;auth=false;clearTimeout(autoTimer);
- say=help=t().start;
- const H=ht();
- const starBtns=[1,2,3].map(st=>`<button data-a="stars" data-v="${st}" class="${D.cfg.stars===st?'sel':''}" aria-pressed="${D.cfg.stars===st}" aria-label="${st} ★ ${esc(H.lenLabels[st-1])}. ${esc(H.lenHints[st-1])}"><span class="stars" aria-hidden="true">${'★'.repeat(st)}</span><span class="lenlabel">${esc(H.lenLabels[st-1])}</span><span class="lenhint">${esc(H.lenHints[st-1])}</span></button>`).join('');
- m.innerHTML=`<div class="card fade"><div class="masthead">La Voz del Jubilado</div>${photoHTML('fotos/portada-monte-san-pedro.webp','fotos/foto-001.webp','qpic','A Coruña y el mar desde el Monte de San Pedro')}<p>${esc(t().sub)}</p>
- <h2>${esc(H.starsQ)}</h2><div class="choiceRow">${starBtns}</div>
- <div class="row">${btn('start',t().start,'','p')}</div>
- ${installBtnHTML()}
- <p class="msg">${esc(warn)}</p></div>`;
- applyLook();hydratePictos(m);restartScan();
+ start();
 }
 /* Al agotarse las noticias sin ver, se refresca el RSS antes de reciclar
    ninguna: entran noticias nuevas y el bucle sigue sin repetir. */
@@ -1290,7 +1294,7 @@ function pickNews(first){
 }
 function start(){
  eyeSince=Date.now();
- roundNo=0;gameIdx=0;newsPair=0;slotWasVideo=false;miniAppSlotCount=0;slotCount=0;feedSlotIdx=0;sessionStart=Date.now();lastRest=Date.now(); /* al empezar, la sesión abre por el bloque de A Coruña (recycleTopBlock); dentro de la sesión no se repiten noticias */
+ roundNo=0;gameIdx=0;newsPair=0;slotWasVideo=false;miniAppSlotCount=0;firstSongShown=false;slotCount=0;feedSlotIdx=0;sessionStart=Date.now();lastRest=Date.now(); /* al empezar, la sesión abre por el bloque de A Coruña (recycleTopBlock); dentro de la sesión no se repiten noticias */
  nextRound(true);
 }
 async function nextRound(first){
@@ -1554,6 +1558,14 @@ function showMiniApp(x){
  }).catch(()=>{clearTimeout(probeTimer);fail()});
 }
 function showSlot(x){ /* hueco tras dos noticias con su pregunta: actividad|vídeo|imagen|lugar_ciudad */
+ if(firstSongPending()){ /* sexta página contando la portada: la primera canción ocupa este primer hueco, antes que mini-app, lugar, actividad o vídeo del feed; no consume turno de mini-app ni de rotación, que empiezan en el siguiente hueco */
+  firstSongShown=true;
+  D.pendingRewards=D.pendingRewards.filter(r=>r.kind!=='song'); /* ninguna canción en cola de antes puede adelantarla ni repetirla enseguida */
+  D.songCount=0;save(); /* las siguientes canciones cuentan desde esta, según «cada cuántas noticias» */
+  slotWasVideo=true;delete x.slot;
+  x.song=true;x.age=D.cfg.age||70;
+  return show(); /* show() pone su pregunta justo después, como con cualquier canción */
+ }
  if(eyeDue())return eyeScreen(); /* descanso de la vista: el hueco espera sin resolverse */
  miniAppSlotCount++;
  if(miniAppSlotCount%3===1){
@@ -3355,7 +3367,9 @@ pt:{title:'Hora de descansar a vista',text:'Já está há um tempo a olhar para 
 fr:{title:'Il est temps de reposer vos yeux',text:'Vous regardez l’écran depuis un moment. Une courte pause protège vos yeux.',tips:[['👀','ojo','Regardez au loin un moment'],['😉','ojo','Clignez des yeux plusieurs fois'],['🚶','levantarse','Levez-vous et étirez-vous'],['💧','beber agua','Buvez un verre d’eau']],resting:'Repos des yeux… Regardez par la fenêtre, au loin.'}};
 const eyeT=()=>EYE_T[D.cfg.lang]||EYE_T.es;
 function eyeDue(){
- return !!(ses&&!ses.preview&&D.cfg.rest>0&&Date.now()-eyeSince>=D.cfg.rest*6e4);
+ /* hasta que salga la primera canción (sexta página) el aviso espera:
+    si se colara antes, la canción ya no sería la sexta página */
+ return !!(ses&&!ses.preview&&!firstSongPending()&&D.cfg.rest>0&&Date.now()-eyeSince>=D.cfg.rest*6e4);
 }
 function eyeScreen(){
  G=null;expanded=null;clearTimeout(autoTimer);
@@ -3728,7 +3742,7 @@ const A={
  closeOverlay(v,b,e){if(b.classList.contains('overlay')&&e&&e.target!==b)return;closeOverlay()},
  gate(){gate()},
  full(){full()},
- splash(v,b){b.remove();full(true);refresh(false);loadCustomFeed()}, /* sin GPS: nunca se pide ubicación */
+ splash(){const s=document.querySelector('#splash');if(s)s.remove();full(true);refresh(false);loadCustomFeed();start()}, /* sin pantalla intermedia; sin GPS: nunca se pide ubicación */
  say(){const txt=say,nav=navSeq; /* único sitio que hace sonar la voz: pulsar Escuchar */if(speechSynthesis&&speechSynthesis.speaking&&currentSpeech){/* no se corta: se espera; si pulsa una flecha, ya no suena */waitSpeech().then(()=>{if(nav===navSeq)speak(txt)})}else speak(txt)},
  pick(v){pick(+v)},
  letter(v,b){pickLetter(+v,b)},
