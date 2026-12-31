@@ -49,6 +49,7 @@
 | Tanda | Fecha | Qué entró | Estado | Notas |
 |---|---|---|---|---|
 | semilla-2026-12-30 | 2026-12-30 | 250 ítems del feed vigente: 130 noticias, 55 actividades, 40 lugares, 24 vídeos, 1 mini-app | publicado-en-feed | Enlace público pendiente de sincronizar por Jesús; nada subido a Netlify por esta vía |
+| feed-2026-12-31 | 2026-12-31 | Actualización diaria 08:00: 20 noticias nuevas de hoy/ayer (10 A Coruña y comarca, 6 Galicia, 4 España), 14 retiradas (más de 7 días o caducadas de «hoy»); feed vigente 256 ítems: 136 noticias (76 A Coruña/comarca, 49 Galicia, 11 España), 55 actividades, 40 lugares, 24 vídeos, 1 mini-app | publicado-en-feed | Publicado en GitHub Pages (feed.json + este documento, repo JRPL73/la-voz-del-jubilado); sin opinión, sin GPS, fotos verificadas por GET con Referer externo; nada subido a Netlify; álbum familiar nunca a GitHub |
 | oficios-2026-12-29 | 2026-12-29 | 5 actividades «Oficios de siempre» (act-oficio-001 a 005) | publicado-en-feed | Aprobadas por Jesús el 2026-12-29 |
 | compra-2026-12-30 | 2026-12-30 | 5 actividades «La cuenta de la compra» (act-compra-001 a 005) | publicado-en-feed | Aprobadas por Jesús el 2026-12-30 |
 | objetos-antes-pendiente | 2026-12-30 | 5 actividades «Objetos de casa de antes» propuestas a las 22:00 | pendiente-aprobacion | Esperando el sí de Jesús; no tocar el feed sin aprobación |
