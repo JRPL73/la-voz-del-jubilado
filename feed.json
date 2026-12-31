@@ -14437,7 +14437,7 @@
    "tipo": "actividad",
    "subtipo": "agenda",
    "lugar": "A Coruña",
-   "categoria": "A Coruña",
+   "categoria": "Agenda",
    "prioridad": 1,
    "fecha": "2026-12-31",
    "tanda": "agenda-coruna-2026-12-31",
@@ -14471,13 +14471,14 @@
     "content_type": "image/jpeg",
     "bytes": 62526,
     "ok": true
-   }
+   },
+   "titulo": "Agenda"
   },
   {
    "tipo": "actividad",
    "subtipo": "agenda",
    "lugar": "A Coruña",
-   "categoria": "A Coruña",
+   "categoria": "Agenda",
    "prioridad": 1,
    "fecha": "2026-12-31",
    "tanda": "agenda-coruna-2026-12-31",
@@ -14511,13 +14512,14 @@
     "content_type": "image/jpeg",
     "bytes": 78499,
     "ok": true
-   }
+   },
+   "titulo": "Agenda"
   },
   {
    "tipo": "actividad",
    "subtipo": "agenda",
    "lugar": "A Coruña",
-   "categoria": "A Coruña",
+   "categoria": "Agenda",
    "prioridad": 1,
    "fecha": "2026-12-31",
    "tanda": "agenda-coruna-2026-12-31",
@@ -14551,13 +14553,14 @@
     "content_type": "image/jpeg",
     "bytes": 118794,
     "ok": true
-   }
+   },
+   "titulo": "Agenda"
   },
   {
    "tipo": "actividad",
    "subtipo": "agenda",
    "lugar": "A Coruña",
-   "categoria": "A Coruña",
+   "categoria": "Agenda",
    "prioridad": 1,
    "fecha": "2026-12-31",
    "tanda": "agenda-coruna-2026-12-31",
@@ -14591,13 +14594,14 @@
     "content_type": "image/jpeg",
     "bytes": 52396,
     "ok": true
-   }
+   },
+   "titulo": "Agenda"
   },
   {
    "tipo": "actividad",
    "subtipo": "agenda",
    "lugar": "A Coruña",
-   "categoria": "A Coruña",
+   "categoria": "Agenda",
    "prioridad": 1,
    "fecha": "2026-12-31",
    "tanda": "agenda-coruna-2026-12-31",
@@ -14631,13 +14635,14 @@
     "content_type": "image/jpeg",
     "bytes": 69487,
     "ok": true
-   }
+   },
+   "titulo": "Agenda"
   },
   {
    "tipo": "actividad",
    "subtipo": "agenda",
    "lugar": "A Coruña",
-   "categoria": "A Coruña",
+   "categoria": "Agenda",
    "prioridad": 1,
    "fecha": "2026-12-31",
    "tanda": "agenda-coruna-2026-12-31",
@@ -14671,7 +14676,8 @@
     "content_type": "image/jpeg",
     "bytes": 63937,
     "ok": true
-   }
+   },
+   "titulo": "Agenda"
   }
  ],
  "secuencia_sugerida": [

@@ -2987,8 +2987,8 @@ function adultRound(type,n,lv,x){
     'Piense en el día de hoy.','La respuesta es «'+ans+'».',['📅','calendario'],'');
    r.name='Orientación';r.photo=it.img||refPhoto(it.q+' '+ans+' calendario');return r;
   }
-  const NAMES={refran:'Refranes',vida_diaria:'La vida diaria',geografia:'Geografía',festivo:'Fiestas del año',orientacion:'Orientación'};
-  const ICONS={refran:['💬','hablar'],vida_diaria:['🏠','casa'],geografia:['🌍','mundo'],festivo:['🎉','fiesta'],orientacion:['📅','calendario']};
+  const NAMES={agenda:'Agenda',refran:'Refranes',vida_diaria:'La vida diaria',geografia:'Geografía',festivo:'Fiestas del año',orientacion:'Orientación'};
+  const ICONS={agenda:['📅','calendario'],refran:['💬','hablar'],vida_diaria:['🏠','casa'],geografia:['🌍','mundo'],festivo:['🎉','fiesta'],orientacion:['📅','calendario']};
   const[icon,term]=ICONS[it.subtipo]||['🌿','planta'];
   const r=R(type,icon,term,it.q,null,it.ans,it.opts.filter(o=>norm(o)!==norm(it.ans)),
    Math.max(2,Math.min(count,it.opts.length)),'Piense con calma.',explain,[icon,term],'');
