@@ -263,7 +263,7 @@
     "bytes": 291797,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-005",
@@ -299,7 +299,7 @@
     "bytes": 203991,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-006",
@@ -443,7 +443,7 @@
     "bytes": 277088,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-010",
@@ -479,7 +479,7 @@
     "bytes": 319956,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-30-coruna-002",
@@ -515,7 +515,7 @@
     "bytes": 228711,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-30-coruna-003",
@@ -551,7 +551,7 @@
     "bytes": 177704,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-30-coruna-004",
@@ -587,7 +587,7 @@
     "bytes": 186065,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-coruna-001",
@@ -623,7 +623,7 @@
     "bytes": 184292,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-001",
@@ -659,7 +659,7 @@
     "bytes": 172848,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-008",
@@ -695,7 +695,7 @@
     "bytes": 248167,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-009",
@@ -731,7 +731,7 @@
     "bytes": 144243,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-010",
@@ -767,7 +767,7 @@
     "bytes": 117627,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-011",
@@ -803,7 +803,7 @@
     "bytes": 204944,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-012",
@@ -839,7 +839,7 @@
     "bytes": 253089,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-coruna-100",
@@ -1019,7 +1019,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/01/A-CORUNA-bus-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-coruna-107",
@@ -1055,7 +1055,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-noite-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-coruna-108",
@@ -1091,7 +1091,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-109",
@@ -1163,7 +1163,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/11/OLEIROS-pista-xeo-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-111",
@@ -1199,7 +1199,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/OLEIROS-belen-lians-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-112",
@@ -1235,7 +1235,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/desexos-2027-Oleiros-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-113",
@@ -1271,7 +1271,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/08/OLEIROS-casa-concello-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-114",
@@ -1307,7 +1307,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/terreos-Oleiros-para-aspanaes-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-115",
@@ -1343,7 +1343,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/Big-Band-municipal-Oleiros-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-116",
@@ -1379,7 +1379,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/OLEIROS-biosfera-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-117",
@@ -1451,7 +1451,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/luces-Nadal-Culleredo-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-119",
@@ -1487,7 +1487,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.calendarioespana.com/img/news/ES/2026/12/cabalgatas-de-reyes-el-martes-5-de-enero-la-noche-previa-al-festivo-del-miercoles-6-en-toda-espana-inl-1-qex640.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-120",
@@ -1523,7 +1523,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://teleasistencia.es/storage/redactor/sHxoGxg9s8hLDSCkphRpWN4n0ecrNp.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-122",
@@ -1703,7 +1703,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/ARTEIXO-casa-do-concello-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-127",
@@ -1739,7 +1739,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ARTEIXO-meicende-centro-de-saude-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-128",
@@ -1775,7 +1775,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.pozuelodealarcon.org/sites/default/files/2022-12/Arranca-Tren-de-la-Navidad-(2)_.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-129",
@@ -1811,7 +1811,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/02/CONCELLO-DE-SADA-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-130",
@@ -1847,7 +1847,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/BETANZOS-luces-nadal-3-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-131",
@@ -1919,7 +1919,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/ABEGONDO-torneo-cancro-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-133",
@@ -1991,7 +1991,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ABEGONDO-historicas-futbol-feminino-crendes-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-135",
@@ -2027,7 +2027,7 @@
     "bytes": 174743,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-136",
@@ -2063,7 +2063,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/12/CARRAL-concurso-luces-nadal-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-137",
@@ -2099,7 +2099,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://static.guiainfantil.com/media/42358/tradicional-cabalgata-de-reyes.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -2351,7 +2351,7 @@
     "bytes": 170902,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-25",
@@ -3107,7 +3107,7 @@
     "bytes": 256575,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-galicia-001",
@@ -3143,7 +3143,7 @@
     "bytes": 555203,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-galicia-002",
@@ -3179,7 +3179,7 @@
     "bytes": 256575,
     "ok": true
    },
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-galicia-004",
@@ -3539,7 +3539,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/10/MUGARDOS-escola-musica-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-105",
@@ -3575,7 +3575,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/san-silvestre-papa-noel-correndo-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -3935,7 +3935,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/concerto-de-Nadal-2026-Deputacion-Ourense-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -4043,7 +4043,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ocioengalicia.com/wp-content/uploads/thumbs/2026/09/xabier-diaz-adufeiras-de-salitre-lugo-2026-535x359.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -4475,7 +4475,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://lugoxa.com/wp-content/uploads/thumbs/2026/12/premios-deporte-xunta-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -4511,7 +4511,7 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/Amencer-Ourense-Operacion-Quilo-2026-636x427.jpg",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -6238,7 +6238,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-005",
@@ -6275,7 +6275,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-006",
@@ -6423,7 +6423,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-010",
@@ -6460,7 +6460,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-30-coruna-002",
@@ -6497,7 +6497,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-30-coruna-003",
@@ -6534,7 +6534,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-30-coruna-004",
@@ -6571,7 +6571,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-coruna-001",
@@ -6608,7 +6608,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-001",
@@ -6645,7 +6645,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-008",
@@ -6682,7 +6682,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-009",
@@ -6719,7 +6719,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-010",
@@ -6756,7 +6756,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-011",
@@ -6793,7 +6793,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-coruna-012",
@@ -6830,7 +6830,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-coruna-100",
@@ -7015,7 +7015,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/01/A-CORUNA-bus-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-coruna-107",
@@ -7052,7 +7052,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-noite-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-coruna-108",
@@ -7089,7 +7089,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-109",
@@ -7163,7 +7163,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/11/OLEIROS-pista-xeo-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-111",
@@ -7200,7 +7200,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/OLEIROS-belen-lians-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-112",
@@ -7237,7 +7237,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/desexos-2027-Oleiros-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-113",
@@ -7274,7 +7274,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/08/OLEIROS-casa-concello-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-114",
@@ -7311,7 +7311,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/terreos-Oleiros-para-aspanaes-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-115",
@@ -7348,7 +7348,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/Big-Band-municipal-Oleiros-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-116",
@@ -7385,7 +7385,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/OLEIROS-biosfera-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-117",
@@ -7459,7 +7459,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/luces-Nadal-Culleredo-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-119",
@@ -7496,7 +7496,7 @@
    },
    "pregunta_foto_url": "https://www.calendarioespana.com/img/news/ES/2026/12/cabalgatas-de-reyes-el-martes-5-de-enero-la-noche-previa-al-festivo-del-miercoles-6-en-toda-espana-inl-1-qex640.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-120",
@@ -7533,7 +7533,7 @@
    },
    "pregunta_foto_url": "https://teleasistencia.es/storage/redactor/sHxoGxg9s8hLDSCkphRpWN4n0ecrNp.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-122",
@@ -7718,7 +7718,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/ARTEIXO-casa-do-concello-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-127",
@@ -7755,7 +7755,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ARTEIXO-meicende-centro-de-saude-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-128",
@@ -7792,7 +7792,7 @@
    },
    "pregunta_foto_url": "https://www.pozuelodealarcon.org/sites/default/files/2022-12/Arranca-Tren-de-la-Navidad-(2)_.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-129",
@@ -7829,7 +7829,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/02/CONCELLO-DE-SADA-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-130",
@@ -7866,7 +7866,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/BETANZOS-luces-nadal-3-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-131",
@@ -7940,7 +7940,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/ABEGONDO-torneo-cancro-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-133",
@@ -8014,7 +8014,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ABEGONDO-historicas-futbol-feminino-crendes-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-135",
@@ -8051,7 +8051,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-136",
@@ -8088,7 +8088,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/12/CARRAL-concurso-luces-nadal-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-137",
@@ -8125,7 +8125,7 @@
    },
    "pregunta_foto_url": "https://static.guiainfantil.com/media/42358/tradicional-cabalgata-de-reyes.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -8384,7 +8384,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-25",
@@ -9124,7 +9124,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-galicia-001",
@@ -9161,7 +9161,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-galicia-002",
@@ -9198,7 +9198,7 @@
     "ok": true
    },
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-galicia-004",
@@ -9568,7 +9568,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/10/MUGARDOS-escola-musica-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-105",
@@ -9605,7 +9605,7 @@
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/san-silvestre-papa-noel-correndo-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -9975,7 +9975,7 @@
    },
    "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/concerto-de-Nadal-2026-Deputacion-Ourense-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -10086,7 +10086,7 @@
    },
    "pregunta_foto_url": "https://ocioengalicia.com/wp-content/uploads/thumbs/2026/09/xabier-diaz-adufeiras-de-salitre-lugo-2026-535x359.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -10530,7 +10530,7 @@
    },
    "pregunta_foto_url": "https://lugoxa.com/wp-content/uploads/thumbs/2026/12/premios-deporte-xunta-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -10567,7 +10567,7 @@
    },
    "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/Amencer-Ourense-Operacion-Quilo-2026-636x427.jpg",
    "tipo": "noticia",
-   "iframe_estado": "ok"
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",

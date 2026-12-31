@@ -1890,7 +1890,7 @@ function watchNewsFrame(frame,n){
    frame-ancestors 'self', comprobado en sus cabeceras): con ellos ni se
    intenta el marco, se muestra directamente el aviso amable y el texto
    completo, nunca una pantalla en blanco. */
-const FRAME_BLOCKED=['eldiariodemadrid.es','diariogallego.es','noticiascoruna.es','abegondo.info','fotocasa.es','caminosantiagocompostela.com','viajandoenautocaravana.es','santiagodecompostela.gal','ocioriasaltas.com','gacetaviajera.com','nortegid.es','ociovigo.com','eldepartamental.es','murciaactualidad.com','oceanografic.org','diariodesantiago.es','cadenaser.com','elpais.com','galiciapress.es','huffingtonpost.es','articulo14.es','elfolio.es','albacete.es'];
+const FRAME_BLOCKED=['eldiariodemadrid.es','diariogallego.es','noticiascoruna.es','abegondo.info','fotocasa.es','caminosantiagocompostela.com','viajandoenautocaravana.es','santiagodecompostela.gal','ocioriasaltas.com','gacetaviajera.com','nortegid.es','ociovigo.com','eldepartamental.es','murciaactualidad.com','oceanografic.org','diariodesantiago.es','cadenaser.com','elpais.com','galiciapress.es','huffingtonpost.es','articulo14.es','elfolio.es','albacete.es','acorunaxa.com','ribeirasacraxa.com','lugoxa.com','ourensexa.com','ocioengalicia.com'];
 const frameBlocked=url=>{try{const h=new URL(url).hostname;return FRAME_BLOCKED.some(d=>h===d||h.endsWith('.'+d))}catch(e){return false}};
 function showExpanded(n,mode,notice){
  G=null;expanded=n;clearTimeout(autoTimer);
@@ -1906,12 +1906,12 @@ function showExpanded(n,mode,notice){
      capa transparente (.newsshield) encima que captura todos los clics, así
      ningún enlace se abre; el desplazamiento es del contenedor
      (.newsframewrap overflow-y:auto), porque al ser dominio ajeno el iframe
-     no se puede desplazar desde fuera. sandbox sin allow-scripts: el periódico se ve como página impresa, sin su
+     no se puede desplazar desde fuera. sandbox vacío, sin allow-scripts ni allow-same-origin (cookies y almacenamiento de terceros bloqueados): el periódico se ve como página impresa, sin su
      aviso de cookies ni muro de pago, que oscurecen la noticia con un velo
      gris semitransparente imposible de quitar porque la capa impide tocarlo;
      sin allow-top-navigation ni allow-popups tampoco puede sacar a la persona
      de la app ni abrir ventanas, y sin allow="autoplay" ningún sonido. */
-  m.innerHTML=`<div class="newsstage" role="dialog" aria-label="${esc(ht().fullNews)}">${bar}<div class="newsframewrap" id="newsFrameWrap"><div class="newsloading" id="newsLoading">${esc(L.loading)}</div><iframe id="newsFrame" src="${esc(url)}" title="${esc(n.t)}" sandbox="allow-same-origin" referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="newsshield" aria-hidden="true"></div></div>${arrows}</div>`;
+  m.innerHTML=`<div class="newsstage" role="dialog" aria-label="${esc(ht().fullNews)}">${bar}<div class="newsframewrap" id="newsFrameWrap"><div class="newsloading" id="newsLoading">${esc(L.loading)}</div><iframe id="newsFrame" src="${esc(url)}" title="${esc(n.t)}" sandbox="" referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="newsshield" aria-hidden="true"></div></div>${arrows}</div>`;
  }else{
   const img=safeImg(n.img);
   const visual=newsVisual(n); /* foto real arriba, titular debajo; si la suya falla, la del lugar */
