@@ -69,6 +69,8 @@ button.scan-focus{outline:6px solid var(--amber);outline-offset:3px}
 .fade{animation:fadein .45s ease}
 .iconbtn{min-width:60px;min-height:60px;padding:6px 10px;font-size:1.25rem;border-radius:16px}
 .pill{background:var(--soft);border:3px solid var(--green);color:var(--green2);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+#sectionPill{display:inline-flex;align-items:center;min-height:54px;max-width:42vw;padding:4px 14px;border:3px solid var(--green);border-radius:16px;background:var(--soft);color:var(--green2);font-weight:700;font-size:1.05rem;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#m .card .catplate,#m .card .gametitle,#m .card .videobar{display:none!important}/* el epígrafe va arriba, en la cabecera, como en el APK: no se repite dentro de la tarjeta y se gana altura */
 h1{font-size:1.55rem;line-height:1.3;margin:.35em 0}
 h2{font-size:1.3rem;margin:.4em 0}
 .card{background:var(--card);border-radius:var(--radius);padding:20px 18px;box-shadow:0 8px 24px rgba(35,64,58,.13);margin:12px 0}
@@ -251,7 +253,7 @@ body.newsfull{overflow:hidden}
 .check{display:flex;align-items:center;gap:12px;min-height:56px;font-weight:700;cursor:pointer}
 .check input{width:34px;height:34px;accent-color:var(--green)}
 @media(orientation:landscape) and (max-height:540px){.newsgrid{display:grid;grid-template-columns:1fr 1.5fr;gap:16px;align-items:center}.pic{height:56vh}h1{font-size:1.25rem}main{padding-bottom:calc(98px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}button.arrowbtn{width:62px;height:62px;min-width:62px;min-height:62px}button.listenbtn{height:62px;min-height:62px}.newsscroll{padding-bottom:calc(98px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
-@media(max-width:520px){.pill{display:none}.pic{height:21vh}.pic.lugar{height:34vh}div.pic{font-size:11vh}.card{padding:14px 14px}.row{margin:10px 0}main{padding-top:8px}.pill{font-size:.68rem;padding:5px 8px}.iconbtn{min-width:48px;min-height:54px;padding:4px 6px;font-size:1.1rem}h1{font-size:1.35rem}.big{font-size:1.9rem}button.arrowbtn{width:68px;height:68px;min-width:68px;min-height:68px;font-size:1.9rem;border-radius:19px}button.listenbtn{height:68px;min-height:68px;padding:0 14px;font-size:.95rem;max-width:calc(100vw - 172px)}}
+@media(max-width:520px){#sectionPill{max-width:34vw;font-size:.92rem;padding:4px 10px}.pic{height:21vh}.pic.lugar{height:34vh}div.pic{font-size:11vh}.card{padding:14px 14px}.row{margin:10px 0}main{padding-top:8px}.pill{font-size:.68rem;padding:5px 8px}.iconbtn{min-width:48px;min-height:54px;padding:4px 6px;font-size:1.1rem}h1{font-size:1.35rem}.big{font-size:1.9rem}button.arrowbtn{width:68px;height:68px;min-width:68px;min-height:68px;font-size:1.9rem;border-radius:19px}button.listenbtn{height:68px;min-height:68px;padding:0 14px;font-size:.95rem;max-width:calc(100vw - 172px)}}
 @media print{header,#splash,.overlay,.newsstage,button.arrowbtn,button.listenbtn{display:none!important}}
 
 /* ===== Portada animada: el periódico se abre y entra solo =====
@@ -286,8 +288,7 @@ body.reduce-motion .paper-cover{animation:none;transform:rotateY(-168deg);opacit
 </head>
 <body>
 <header>
- <button class="iconbtn" id="navHome" data-a="home" aria-label="Inicio">🏠</button>
- <span class="pill" id="roundPill">🌿</span>
+ <span id="sectionPill" aria-live="polite">🌿 Jubilado</span>
  <span class="sp"></span>
  <label class="fontctl" title="Tamaño de letra"><span class="a-small" aria-hidden="true">A</span><input type="range" id="fontRange" min="0" max="2" step="1" value="1" aria-label="Tamaño de letra"><span class="a-big" aria-hidden="true">A</span></label>
  <button class="iconbtn" id="navSettings" data-a="settings" aria-label="Ajustes">⚙️</button>
@@ -1145,6 +1146,18 @@ let ses=null,G=null,roundSeq=0,newsPair=0,slotWasVideo=false,miniAppSlotCount=0,
 const firstSongPending=()=>!!(ses&&!ses.preview&&D.cfg.songs&&!firstSongShown);
 
 /* ================= Aspecto ================= */
+/* Epígrafe de sección arriba, en vez del botón de la casa, igual que en
+   el APK: se lee del epígrafe de la tarjeta actual (noticia: Coruña,
+   Portadas…; pregunta/actividad: .gametitle; vídeo/canción: .videobar;
+   mini-app: su barra de título) y el de dentro de la tarjeta se oculta
+   por CSS para no repetirlo. Si una pantalla no trae epígrafe, se
+   conserva el último. */
+let lastSection='';
+function syncSection(){
+ const el=document.querySelector('#m .miniappbar')||document.querySelector('#m .card .catplate')||document.querySelector('#m .card .gametitle')||document.querySelector('#m .card .videobar');
+ if(el){const c=el.cloneNode(true);c.querySelectorAll('.picto,img,.star').forEach(n=>n.remove());const txt=(c.textContent||'').replace(/\s+/g,' ').trim();if(txt)lastSection=txt}
+ const pill=$('#sectionPill');if(pill&&lastSection)pill.textContent=lastSection;
+}
 function applyLook(){
  document.documentElement.lang=D.cfg.lang;
  document.documentElement.style.setProperty('--fs',[19,23,28][D.cfg.font]+'px');
@@ -1154,8 +1167,8 @@ function applyLook(){
  const sd=$('#splashDate');if(sd)sd.textContent=new Date().toLocaleDateString((LANGS.find(l=>l[0]===D.cfg.lang)||LANGS[0])[2],{weekday:'long',day:'numeric',month:'long',year:'numeric'});
  const fr=$('#fontRange');if(fr)fr.value=D.cfg.font;
  watchPhotos();
- $('#roundPill').textContent=ses?('📰 '+t().round+' '+roundNo):'🌿 Jubilado';
- const nav=NAV[D.cfg.lang]||NAV.es;$('#navHome').setAttribute('aria-label',nav[0]);const fr2=$('#fontRange');if(fr2)fr2.setAttribute('aria-label',nav[1]);$('#navSettings').setAttribute('aria-label',nav[2]);$('#navFull').setAttribute('aria-label',nav[3]);
+ const nav=NAV[D.cfg.lang]||NAV.es;const fr2=$('#fontRange');if(fr2)fr2.setAttribute('aria-label',nav[1]);$('#navSettings').setAttribute('aria-label',nav[2]);$('#navFull').setAttribute('aria-label',nav[3]);
+ syncSection();
 }
 function setAge(age){ /* guarda la edad y sugiere letra, voz y nivel inicial; no bloquea nada */
  D.cfg.age=age;
@@ -3902,6 +3915,7 @@ document.addEventListener('change',async e=>{
 addEventListener('pagehide',recordRound);
 addEventListener('error',e=>{const el=e.target;if(el&&el.classList&&(el.classList.contains('top')||el.classList.contains('topimg')))el.style.display='none'},true); /* nunca borrar la foto de la noticia: su onerror pone la copia interna */
 if(window.speechSynthesis)speechSynthesis.getVoices();
+new MutationObserver(()=>syncSection()).observe(m,{childList:true,subtree:true});
 applyLook();home();refresh(false);loadCustomFeed();setupManifestFallback();armCover();
 </script>
 </body>
