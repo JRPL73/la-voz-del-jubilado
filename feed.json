@@ -3,20 +3,20 @@
  "generado": "2026-12-31T10:45:00+01:00",
  "fecha": "2026-12-31",
  "idioma": "es",
- "total_noticias": 141,
- "total_items": 275,
+ "total_noticias": 143,
+ "total_items": 277,
  "conteos": {
-  "noticia": 141,
+  "noticia": 143,
   "actividad": 69,
   "video": 24,
   "lugar_ciudad": 40,
   "juego_html": 1
  },
  "conteos_por_bloque": {
-  "Portadas": 7,
+  "Portadas": 6,
   "A Coruña": 76,
-  "Galicia": 48,
-  "España": 10
+  "Galicia": 49,
+  "España": 12
  },
  "fuentes_locales_usadas": {
   "bloque_1_a_coruna_y_comarca": {
@@ -5890,8 +5890,9 @@
    },
    "tipo": "noticia",
    "orden_portadas": 1,
-   "coincidencia_portadas": "Nochevieja/campanadas: tema de fin de año en casi todas las portadas del 31/12/2026 (lasportadas.es)",
-   "iframe_estado": "bloqueado"
+   "coincidencia_portadas": "Coincide en al menos 6 portadas del 31/12/2026 en lasportadas.es: 20 Minutos, Mediterráneo, El Periódico Extremadura, La Verdad Cartagena, Última Hora y La Voz de Cádiz (campanadas, uvas y relojes de fin de año).",
+   "iframe_estado": "bloqueado",
+   "portadas_coincidentes_minimo": 3
   },
   {
    "id": "2026-12-31-galicia-001",
@@ -5929,17 +5930,17 @@
    },
    "tipo": "noticia",
    "orden_portadas": 2,
-   "coincidencia_portadas": "Año Santo 2027/Puerta Santa: portada de La Voz de Galicia y tema gallego del día en lasportadas.es",
-   "iframe_estado": "ok"
+   "coincidencia_portadas": "Coincide en 3 portadas del 31/12/2026 en lasportadas.es: La Voz de Galicia, La Región y Atlántico Diario (Puerta Santa, Xacobeo y Camino).",
+   "iframe_estado": "ok",
+   "portadas_coincidentes_minimo": 3
   },
   {
    "id": "2026-12-31-portadas-003",
    "fecha": "2026-12-31",
    "lugar": "España",
-   "ambito": "portadas",
-   "categoria": "Portadas",
-   "prioridad": 0,
-   "orden_portadas": 3,
+   "ambito": "espana",
+   "categoria": "España",
+   "prioridad": 3,
    "titular": "El euro cumple 25 años en nuestros bolsillos",
    "resumen_corto": "Mañana, 1 de enero, el euro cumple 25 años en nuestros bolsillos. Los billetes y las monedas llegaron en 2002. Antes pagábamos con pesetas.",
    "resumen_largo": "El 1 de enero de 2002 empezamos a pagar con billetes y monedas de euro. Fue en doce países a la vez. En España dejamos la peseta, que valía 166 pesetas por cada euro. Mañana se cumplen 25 años de aquel cambio. El dinero en efectivo sigue usándose mucho.",
@@ -5961,17 +5962,16 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "«El euro cumple 25 años» en portada de Diario de Navarra y tema económico del día",
+   "coincidencia_portadas": "No alcanza el nuevo criterio de coincidencia en al menos 3 portadas del 31/12/2026; se conserva como noticia España, fuera del bloque Portadas.",
    "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-portadas-004",
    "fecha": "2026-12-31",
    "lugar": "España",
-   "ambito": "portadas",
-   "categoria": "Portadas",
-   "prioridad": 0,
-   "orden_portadas": 4,
+   "ambito": "espana",
+   "categoria": "España",
+   "prioridad": 3,
    "titular": "Las pensiones suben un 3,5 % desde mañana",
    "resumen_corto": "Las pensiones suben un 3,5 % desde mañana, 1 de enero. La subida llega sola, sin pedirla. Las pensiones más bajas suben más.",
    "resumen_largo": "Desde el 1 de enero las pensiones suben un 3,5 % en general. No hay que hacer ningún papel: la subida llega sola en la paga de enero. Las pensiones mínimas y las no contributivas suben más, entre un 8 % y un 14 % según el caso.",
@@ -5993,7 +5993,7 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "Precios y economía doméstica de enero: portada de 20 Minutos y tema coincidente de fin de año",
+   "coincidencia_portadas": "No alcanza el nuevo criterio de coincidencia en al menos 3 portadas del 31/12/2026; se conserva como noticia España, fuera del bloque Portadas.",
    "iframe_estado": "bloqueado"
   },
   {
@@ -6003,7 +6003,7 @@
    "ambito": "portadas",
    "categoria": "Portadas",
    "prioridad": 0,
-   "orden_portadas": 5,
+   "orden_portadas": 3,
    "titular": "En enero suben el gas y algunos recibos de casa",
    "resumen_corto": "En enero suben el gas y algunos recibos de casa. El gas regulado sube un 8,5 %. También suben los sellos de Correos.",
    "resumen_largo": "El año nuevo trae subidas en algunos recibos. El gas regulado de casa sube un 8,5 % desde el 1 de enero. También suben los sellos de Correos y algunas tarifas de teléfono e internet. Conviene mirar los recibos de enero con calma.",
@@ -6025,17 +6025,17 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "«La luz, el agua o el gas subirán desde el 1 de enero»: portada de 20 Minutos",
-   "iframe_estado": "bloqueado"
+   "coincidencia_portadas": "Coincide en al menos 6 portadas del 31/12/2026 en lasportadas.es: 20 Minutos, Hoy, Expansión, Cinco Días, La Región y Atlántico Diario (precios, inflación y subidas de enero).",
+   "iframe_estado": "bloqueado",
+   "portadas_coincidentes_minimo": 3
   },
   {
    "id": "2026-12-31-portadas-006",
    "fecha": "2026-12-31",
    "lugar": "Galicia",
-   "ambito": "portadas",
-   "categoria": "Portadas",
-   "prioridad": 0,
-   "orden_portadas": 6,
+   "ambito": "galicia",
+   "categoria": "Galicia",
+   "prioridad": 2,
    "titular": "La gripe crece en Galicia y la vacuna sigue hasta el 24 de enero",
    "resumen_corto": "La gripe crece en Galicia estos días. La vacuna sigue puesta hasta el 24 de enero. Es gratis y protege, sobre todo a los mayores.",
    "resumen_largo": "Galicia ha entrado en la ola de la gripe y hay más consultas e ingresos, sobre todo en personas mayores. La campaña de vacunación se ha alargado hasta el 24 de enero. Vacunarse es gratis y ayuda a pasar la gripe más suave. También conviene abrigarse y ventilar la casa.",
@@ -6057,7 +6057,7 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "«La ola epidémica de la gripe crece en Galicia»: portada de La Voz de Galicia",
+   "coincidencia_portadas": "No alcanza el nuevo criterio de coincidencia en al menos 3 portadas del 31/12/2026; se conserva como noticia Galicia, fuera del bloque Portadas.",
    "iframe_estado": "bloqueado"
   },
   {
@@ -6067,7 +6067,7 @@
    "ambito": "portadas",
    "categoria": "Portadas",
    "prioridad": 0,
-   "orden_portadas": 7,
+   "orden_portadas": 4,
    "titular": "Temporal de mar en Galicia para despedir el año",
    "resumen_corto": "Hay temporal de mar en Galicia para despedir el año. Las olas pueden llegar a ocho metros. Mejor no acercarse a la primera línea de costa.",
    "resumen_largo": "La borrasca Eric trae viento fuerte y temporal de mar a Galicia y al Cantábrico. Las olas pueden llegar a seis u ocho metros en la costa norte. También lloverá y hará frío en Nochevieja. La recomendación es clara: no acercarse a playas, espigones ni paseos marítimos.",
@@ -6089,8 +6089,9 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "Tiempo de Nochevieja y Año Nuevo: tema coincidente en portadas del norte y nacionales",
-   "iframe_estado": "bloqueado"
+   "coincidencia_portadas": "Coincide en al menos 3 portadas del 31/12/2026 en lasportadas.es: El Diario Montañés, El Norte de Castilla y La Rioja (temporal, viento polar y mala mar de fin de año).",
+   "iframe_estado": "bloqueado",
+   "portadas_coincidentes_minimo": 3
   },
   {
    "id": "2026-12-31-coruna-001",
@@ -15088,6 +15089,70 @@
     "ok": true
    },
    "titulo": "Agenda"
+  },
+  {
+   "id": "2026-12-31-portadas-008",
+   "tipo": "noticia",
+   "fecha": "2026-12-31",
+   "lugar": "Madrid",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "orden_portadas": 5,
+   "portadas_coincidentes_minimo": 3,
+   "titular": "Marta García gana otra vez la San Silvestre de Madrid",
+   "resumen_corto": "Hoy, en Madrid, Marta García ha ganado la San Silvestre Vallecana. Es su tercera victoria seguida en esta carrera de fin de año. Miles de personas han corrido también por las calles.",
+   "resumen_largo": "La San Silvestre Vallecana ha despedido el año en Madrid. Marta García ha ganado la carrera de las mujeres por tercera vez seguida. En la de los hombres ha ganado Jimmy Gressier. Antes, miles de corredores populares han llenado las calles con dorsales y buen ambiente.",
+   "foto_url": "https://elcotidiano.es/wp-content/uploads/2026/12/marta-garcia-oslo-2024-ssu.jpg",
+   "pregunta_foto_url": "https://elcotidiano.es/wp-content/uploads/2026/12/marta-garcia-oslo-2024-ssu.jpg",
+   "foto_credito": "Foto real de Marta García en Oslo, 2024: Ssu / Wikimedia Commons, CC BY-SA 4.0; vía El Cotidiano",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://elcotidiano.es/marta-garcia-gressier-san-silvestre-vallecana-31-diciembre-2026/",
+   "foto_verificada": true,
+   "foto_verificacion": "GET 200 image/jpeg 221393 bytes con Referer externo 31/12/2026",
+   "pregunta": "¿Quién ha ganado otra vez la San Silvestre de Madrid?",
+   "opciones": [
+    "Marta García",
+    "una ciclista",
+    "una nadadora"
+   ],
+   "respuesta_correcta": "Marta García",
+   "fuente_nombre": "El Cotidiano",
+   "fuente_url": "https://elcotidiano.es/marta-garcia-gressier-san-silvestre-vallecana-31-diciembre-2026/",
+   "iframe_estado": "ok",
+   "coincidencia_portadas": "Coincide en 3 portadas del 31/12/2026 en lasportadas.es: El Comercio, La Región y Marca (carreras de San Silvestre)."
+  },
+  {
+   "id": "2026-12-31-portadas-009",
+   "tipo": "noticia",
+   "fecha": "2026-12-31",
+   "lugar": "España",
+   "ambito": "portadas",
+   "categoria": "Portadas",
+   "prioridad": 0,
+   "orden_portadas": 6,
+   "portadas_coincidentes_minimo": 3,
+   "titular": "Fabián Ruiz despide 2026 con seis títulos",
+   "resumen_corto": "Fabián Ruiz despide 2026 con seis títulos. Juega en el París Saint-Germain y en la selección española. Entre los títulos están la Liga de Campeones y el Mundial.",
+   "resumen_largo": "El futbolista Fabián Ruiz ha tenido un año de oro. En 2026 ha ganado seis títulos con su club y con España. Entre ellos están la Liga de Campeones y el Mundial. Los periódicos deportivos lo ponen como uno de los nombres del año.",
+   "foto_url": "https://cid.news/admin/uploads/images/como-se-gana-sextete-ano-og-7c1735e3.jpg",
+   "pregunta_foto_url": "https://cid.news/admin/uploads/images/como-se-gana-sextete-ano-og-7c1735e3.jpg",
+   "foto_credito": "Foto real de la noticia; fuente: CID News",
+   "foto_tipo": "referencia",
+   "foto_fuente_pagina": "https://cid.news/es-es/como-se-gana-sextete-ano",
+   "foto_verificada": true,
+   "foto_verificacion": "GET 200 image/jpeg 123888 bytes con Referer externo 31/12/2026",
+   "pregunta": "¿Cuántos títulos ha ganado Fabián Ruiz en 2026?",
+   "opciones": [
+    "seis títulos",
+    "un título",
+    "ningún título"
+   ],
+   "respuesta_correcta": "seis títulos",
+   "fuente_nombre": "CID News",
+   "fuente_url": "https://cid.news/es-es/como-se-gana-sextete-ano",
+   "iframe_estado": "bloqueado",
+   "coincidencia_portadas": "Coincide en 3 portadas del 31/12/2026 en lasportadas.es: Marca, AS y Las Provincias (año de oro del fútbol español y sus protagonistas)."
   }
  ],
  "secuencia_sugerida": [
@@ -15184,29 +15249,37 @@
  },
  "actualizacion_2026_12_31_portadas": {
   "fuente": "https://www.lasportadas.es/ portadas 31/12/2026",
+  "criterio": "coincidencia en al menos 3 portadas (orden de Jesús, 31/12/2026 noche)",
   "incluidas": [
    "Esta noche, las doce uvas con el reloj de la Puerta del Sol",
    "Hoy se abre la Puerta Santa de la Catedral de Santiago",
+   "En enero suben el gas y algunos recibos de casa",
+   "Temporal de mar en Galicia para despedir el año",
+   "Marta García gana otra vez la San Silvestre de Madrid",
+   "Fabián Ruiz despide 2026 con seis títulos"
+  ],
+  "fuera_de_portadas_por_no_llegar_a_3": [
    "El euro cumple 25 años en nuestros bolsillos",
    "Las pensiones suben un 3,5 % desde mañana",
-   "En enero suben el gas y algunos recibos de casa",
-   "La gripe crece en Galicia y la vacuna sigue hasta el 24 de enero",
-   "Temporal de mar en Galicia para despedir el año"
+   "La gripe crece en Galicia y la vacuna sigue hasta el 24 de enero"
   ],
   "descartadas_por_duras": [
-   "Putin/Ucrania (ABC)",
-   "espías de Marruecos/Pegasus (ABC)",
-   "Trump y aliados latinoamericanos (La Razón)",
-   "Ceuta (El Mundo)",
-   "política de partidos/alcaldables (La Región, El Periódico)"
+   "Putin/Ucrania",
+   "espías de Marruecos/Pegasus",
+   "Trump/Cuba y aliados latinoamericanos",
+   "Ceuta",
+   "política de partidos/alcaldables",
+   "hackeo a la DGT",
+   "crímenes machistas",
+   "desaparición en Ribera del Fresno"
   ]
  },
  "auditoria_enlaces_mas": {
   "fecha": "2026-12-31",
-  "noticias": 141,
-  "iframe_ok": 105,
-  "bloqueado_texto": 36,
+  "noticias": 143,
+  "iframe_ok": 59,
+  "bloqueado_texto": 84,
   "sin_enlace": 0,
-  "nota": "iframe_estado por noticia: ok = la página original carga en iframe; bloqueado = el periódico impide iframe (X-Frame-Options/frame-ancestors) o no carga de forma fiable, el botón + muestra aviso y texto completo sin pantalla en blanco."
+  "nota": "iframe_estado por noticia: ok = la página original carga en iframe; bloqueado = el periódico impide iframe (X-Frame-Options/frame-ancestors), panel de cookies gris o no carga de forma fiable, el botón + muestra aviso y texto completo sin pantalla en blanco."
  }
 }
