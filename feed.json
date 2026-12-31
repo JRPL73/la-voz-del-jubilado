@@ -154,7 +154,8 @@
     "content_type": "image/png",
     "bytes": 79857,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-002",
@@ -189,7 +190,8 @@
     "content_type": "image/png",
     "bytes": 79857,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-003",
@@ -224,7 +226,8 @@
     "content_type": "image/png",
     "bytes": 91975,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-004",
@@ -259,7 +262,8 @@
     "content_type": "image/jpeg",
     "bytes": 291797,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-005",
@@ -294,7 +298,8 @@
     "content_type": "image/jpeg",
     "bytes": 203991,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-006",
@@ -329,7 +334,8 @@
     "content_type": "image/webp",
     "bytes": 167148,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-007",
@@ -364,7 +370,8 @@
     "content_type": "image/jpeg",
     "bytes": 104891,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-008",
@@ -399,7 +406,8 @@
     "content_type": "image/png",
     "bytes": 79857,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-009",
@@ -434,7 +442,8 @@
     "content_type": "image/jpeg",
     "bytes": 277088,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-010",
@@ -469,7 +478,8 @@
     "content_type": "image/jpeg",
     "bytes": 319956,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-coruna-002",
@@ -504,7 +514,8 @@
     "content_type": "image/jpeg",
     "bytes": 228711,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-coruna-003",
@@ -539,7 +550,8 @@
     "content_type": "image/jpeg",
     "bytes": 177704,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-coruna-004",
@@ -574,7 +586,8 @@
     "content_type": "image/jpeg",
     "bytes": 186065,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-coruna-001",
@@ -609,7 +622,8 @@
     "content_type": "image/jpeg",
     "bytes": 184292,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-001",
@@ -644,7 +658,8 @@
     "content_type": "image/jpeg",
     "bytes": 172848,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-008",
@@ -679,7 +694,8 @@
     "content_type": "image/jpeg",
     "bytes": 248167,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-009",
@@ -714,7 +730,8 @@
     "content_type": "image/jpeg",
     "bytes": 144243,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-010",
@@ -749,7 +766,8 @@
     "content_type": "image/jpeg",
     "bytes": 117627,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-011",
@@ -784,7 +802,8 @@
     "content_type": "image/jpeg",
     "bytes": 204944,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-012",
@@ -819,7 +838,8 @@
     "content_type": "image/jpeg",
     "bytes": 253089,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-100",
@@ -854,7 +874,8 @@
     "bytes": 317237,
     "ok": true
    },
-   "pregunta_foto_url": "https://img.modaengafas.com/wp-content/uploads/2019/10/turismo-playa-recurso.jpg"
+   "pregunta_foto_url": "https://img.modaengafas.com/wp-content/uploads/2019/10/turismo-playa-recurso.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-101",
@@ -889,7 +910,8 @@
     "bytes": 54657,
     "ok": true
    },
-   "pregunta_foto_url": "https://urnietakosalesiarrak.com/wp-content/uploads/2021/12/carpa-circo-color-rojo-blanco_1308-37417.jpg"
+   "pregunta_foto_url": "https://urnietakosalesiarrak.com/wp-content/uploads/2021/12/carpa-circo-color-rojo-blanco_1308-37417.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-102",
@@ -924,7 +946,8 @@
     "bytes": 115376,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.espanafascinante.com/media/espanafascinante/images/2024/08/14/20240814093705436034.jpg"
+   "pregunta_foto_url": "https://www.espanafascinante.com/media/espanafascinante/images/2024/08/14/20240814093705436034.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-103",
@@ -959,7 +982,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://globaltag.mx/fotos/estadio.webp"
+   "pregunta_foto_url": "https://globaltag.mx/fotos/estadio.webp",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-106",
@@ -994,7 +1018,8 @@
     "bytes": 185080,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/01/A-CORUNA-bus-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/01/A-CORUNA-bus-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-107",
@@ -1029,7 +1054,8 @@
     "bytes": 180934,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-noite-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-noite-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-108",
@@ -1064,7 +1090,8 @@
     "bytes": 240890,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-109",
@@ -1099,7 +1126,8 @@
     "bytes": 70780,
     "ok": true
    },
-   "pregunta_foto_url": "https://oleiros.online/rails/active_storage/blobs/g3wff5atn8d7dptvu0n09cfmkxtv"
+   "pregunta_foto_url": "https://oleiros.online/rails/active_storage/blobs/g3wff5atn8d7dptvu0n09cfmkxtv",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-110",
@@ -1134,7 +1162,8 @@
     "bytes": 242299,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/11/OLEIROS-pista-xeo-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/11/OLEIROS-pista-xeo-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-111",
@@ -1169,7 +1198,8 @@
     "bytes": 161998,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/OLEIROS-belen-lians-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/OLEIROS-belen-lians-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-112",
@@ -1204,7 +1234,8 @@
     "bytes": 283489,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/desexos-2027-Oleiros-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/desexos-2027-Oleiros-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-113",
@@ -1239,7 +1270,8 @@
     "bytes": 243207,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/08/OLEIROS-casa-concello-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/08/OLEIROS-casa-concello-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-114",
@@ -1274,7 +1306,8 @@
     "bytes": 223281,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/terreos-Oleiros-para-aspanaes-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/terreos-Oleiros-para-aspanaes-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-115",
@@ -1309,7 +1342,8 @@
     "bytes": 208008,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/Big-Band-municipal-Oleiros-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/Big-Band-municipal-Oleiros-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-116",
@@ -1344,7 +1378,8 @@
     "bytes": 180982,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/OLEIROS-biosfera-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/OLEIROS-biosfera-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-117",
@@ -1379,7 +1414,8 @@
     "bytes": 89270,
     "ok": true
    },
-   "pregunta_foto_url": "https://diariogallego.es/media/2026/12/o-concello-de-culleredo-presenta-a-sua-programacion-completa-de-nadal-con-actividades-para-todos-os-publicos.webp"
+   "pregunta_foto_url": "https://diariogallego.es/media/2026/12/o-concello-de-culleredo-presenta-a-sua-programacion-completa-de-nadal-con-actividades-para-todos-os-publicos.webp",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-118",
@@ -1414,7 +1450,8 @@
     "bytes": 203746,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/luces-Nadal-Culleredo-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/luces-Nadal-Culleredo-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-119",
@@ -1449,7 +1486,8 @@
     "bytes": 123806,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.calendarioespana.com/img/news/ES/2026/12/cabalgatas-de-reyes-el-martes-5-de-enero-la-noche-previa-al-festivo-del-miercoles-6-en-toda-espana-inl-1-qex640.jpg"
+   "pregunta_foto_url": "https://www.calendarioespana.com/img/news/ES/2026/12/cabalgatas-de-reyes-el-martes-5-de-enero-la-noche-previa-al-festivo-del-miercoles-6-en-toda-espana-inl-1-qex640.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-120",
@@ -1484,7 +1522,8 @@
     "bytes": 94995,
     "ok": true
    },
-   "pregunta_foto_url": "https://teleasistencia.es/storage/redactor/sHxoGxg9s8hLDSCkphRpWN4n0ecrNp.jpg"
+   "pregunta_foto_url": "https://teleasistencia.es/storage/redactor/sHxoGxg9s8hLDSCkphRpWN4n0ecrNp.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-122",
@@ -1519,7 +1558,8 @@
     "bytes": 247760,
     "ok": true
    },
-   "pregunta_foto_url": "https://ninhosdesonho.com/imagens/blogue/artigo/2026-10-15/2026-10-15_1.webp"
+   "pregunta_foto_url": "https://ninhosdesonho.com/imagens/blogue/artigo/2026-10-15/2026-10-15_1.webp",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-123",
@@ -1554,7 +1594,8 @@
     "bytes": 302525,
     "ok": true
    },
-   "pregunta_foto_url": "https://estaticos-cdn.prensaiberica.es/clip/22358486-c869-4e3d-82fc-14198ea08f89_source-aspect-ratio_default_0.jpg"
+   "pregunta_foto_url": "https://estaticos-cdn.prensaiberica.es/clip/22358486-c869-4e3d-82fc-14198ea08f89_source-aspect-ratio_default_0.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-124",
@@ -1589,7 +1630,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.radioseibo.org/wp-content/uploads/2023/06/campamentos-01.jpg"
+   "pregunta_foto_url": "https://www.radioseibo.org/wp-content/uploads/2023/06/campamentos-01.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-125",
@@ -1624,7 +1666,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://negociocloudrentable.itreseller.es/files/202312/industria.png"
+   "pregunta_foto_url": "https://negociocloudrentable.itreseller.es/files/202312/industria.png",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-126",
@@ -1659,7 +1702,8 @@
     "bytes": 195077,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/ARTEIXO-casa-do-concello-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/ARTEIXO-casa-do-concello-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-127",
@@ -1694,7 +1738,8 @@
     "bytes": 269997,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ARTEIXO-meicende-centro-de-saude-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ARTEIXO-meicende-centro-de-saude-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-128",
@@ -1729,7 +1774,8 @@
     "bytes": 194663,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.pozuelodealarcon.org/sites/default/files/2022-12/Arranca-Tren-de-la-Navidad-(2)_.jpg"
+   "pregunta_foto_url": "https://www.pozuelodealarcon.org/sites/default/files/2022-12/Arranca-Tren-de-la-Navidad-(2)_.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-129",
@@ -1764,7 +1810,8 @@
     "bytes": 228391,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/02/CONCELLO-DE-SADA-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/02/CONCELLO-DE-SADA-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-130",
@@ -1799,7 +1846,8 @@
     "bytes": 271099,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/BETANZOS-luces-nadal-3-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/BETANZOS-luces-nadal-3-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-131",
@@ -1834,7 +1882,8 @@
     "bytes": 346918,
     "ok": true
    },
-   "pregunta_foto_url": "https://lasagranoticias.es/uploads/2026/12/villaseca-san-silvestre-archivo-e0ef92fa.webp"
+   "pregunta_foto_url": "https://lasagranoticias.es/uploads/2026/12/villaseca-san-silvestre-archivo-e0ef92fa.webp",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-132",
@@ -1869,7 +1918,8 @@
     "bytes": 148703,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/ABEGONDO-torneo-cancro-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/ABEGONDO-torneo-cancro-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-133",
@@ -1904,7 +1954,8 @@
     "bytes": 172980,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.abegondo.info/user/pages/03.blog/abegondo-abre-el-plazo-de-alegaciones-al-modificado-del-itinerario-peatonal-del/camino%20meangos.webp"
+   "pregunta_foto_url": "https://www.abegondo.info/user/pages/03.blog/abegondo-abre-el-plazo-de-alegaciones-al-modificado-del-itinerario-peatonal-del/camino%20meangos.webp",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-134",
@@ -1939,7 +1990,8 @@
     "bytes": 225570,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ABEGONDO-historicas-futbol-feminino-crendes-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ABEGONDO-historicas-futbol-feminino-crendes-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-135",
@@ -1974,7 +2026,8 @@
     "content_type": "image/jpeg",
     "bytes": 174743,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-136",
@@ -2009,7 +2062,8 @@
     "bytes": 288075,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/12/CARRAL-concurso-luces-nadal-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/12/CARRAL-concurso-luces-nadal-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-137",
@@ -2044,7 +2098,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://static.guiainfantil.com/media/42358/tradicional-cabalgata-de-reyes.jpg"
+   "pregunta_foto_url": "https://static.guiainfantil.com/media/42358/tradicional-cabalgata-de-reyes.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2079,7 +2134,8 @@
     "content_type": "image/jpeg",
     "bytes": 529677,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2114,7 +2170,8 @@
     "bytes": 170598,
     "ok": true
    },
-   "pregunta_foto_url": "https://cdn-blog.superprof.com/blog_gb/wp-content/uploads/2026/01/church-choir-stage-perform-service.jpg.webp"
+   "pregunta_foto_url": "https://cdn-blog.superprof.com/blog_gb/wp-content/uploads/2026/01/church-choir-stage-perform-service.jpg.webp",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-26",
@@ -2149,7 +2206,8 @@
     "bytes": 79857,
     "ok": true
    },
-   "pregunta_foto_url": "https://baliza.news/media/48/nochevieja-coruna-san-silvestre-que-abre.png"
+   "pregunta_foto_url": "https://baliza.news/media/48/nochevieja-coruna-san-silvestre-que-abre.png",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2184,7 +2242,8 @@
     "bytes": 12890,
     "ok": true
    },
-   "pregunta_foto_url": "https://coroscanarios.org/wp-content/uploads/2019/11/IMG_3857-scaled.jpg"
+   "pregunta_foto_url": "https://coroscanarios.org/wp-content/uploads/2019/11/IMG_3857-scaled.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-26",
@@ -2219,7 +2278,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://elblog.bintercanarias.com/hs-fs/hubfs/Aquarium_Finisterrae-1.jpg?width=6660&name=Aquarium_Finisterrae-1.jpg"
+   "pregunta_foto_url": "https://elblog.bintercanarias.com/hs-fs/hubfs/Aquarium_Finisterrae-1.jpg?width=6660&name=Aquarium_Finisterrae-1.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -2254,7 +2314,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://img.travesiasdigital.com/2026/08/00-header-renovaciones-de-museos.jpg"
+   "pregunta_foto_url": "https://img.travesiasdigital.com/2026/08/00-header-renovaciones-de-museos.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-28",
@@ -2289,7 +2350,8 @@
     "content_type": "image/jpeg",
     "bytes": 170902,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-25",
@@ -2324,7 +2386,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://payaarquitectos.com/wp-content/uploads/2024/02/11-017_CG-Tecnica_02.jpg"
+   "pregunta_foto_url": "https://payaarquitectos.com/wp-content/uploads/2024/02/11-017_CG-Tecnica_02.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-26",
@@ -2359,7 +2422,8 @@
     "content_type": "image/jpeg",
     "bytes": 529677,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-26",
@@ -2394,7 +2458,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://mundoestrellagalicia.es/content/mega/es/home/blog/categorias/galicia/que-ver-en-a-coruna/_jcr_content/root/container/container/multi_image_1882056453/image-1.coreimg.png/1715587239942/img-mega-blog-que-ver-puerto-es.png"
+   "pregunta_foto_url": "https://mundoestrellagalicia.es/content/mega/es/home/blog/categorias/galicia/que-ver-en-a-coruna/_jcr_content/root/container/container/multi_image_1882056453/image-1.coreimg.png/1715587239942/img-mega-blog-que-ver-puerto-es.png",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -2429,7 +2494,8 @@
     "bytes": 88284,
     "ok": true
    },
-   "pregunta_foto_url": "https://bicosshop.com/themes/bicosshop/assets/img/bicos-home-juguetes.webp"
+   "pregunta_foto_url": "https://bicosshop.com/themes/bicosshop/assets/img/bicos-home-juguetes.webp",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2464,7 +2530,8 @@
     "bytes": 283457,
     "ok": true
    },
-   "pregunta_foto_url": "https://foodandpleasure.com/wp-content/uploads/2025/11/mercados-navidenos-en-europa8-1200x801.jpg"
+   "pregunta_foto_url": "https://foodandpleasure.com/wp-content/uploads/2025/11/mercados-navidenos-en-europa8-1200x801.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -2499,7 +2566,8 @@
     "bytes": 56918,
     "ok": true
    },
-   "pregunta_foto_url": "https://esnavidad.com/assets/images/thumbs/xmas-trad-es-cabalgata.webp"
+   "pregunta_foto_url": "https://esnavidad.com/assets/images/thumbs/xmas-trad-es-cabalgata.webp",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2534,7 +2602,8 @@
     "content_type": "image/webp",
     "bytes": 485934,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2569,7 +2638,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.coruna.gal/IMG/P_Suceso_1453937939313_1099934327828_800_800_U_2b6e4c23350a168cbc9cb7e9654f26.png"
+   "pregunta_foto_url": "https://www.coruna.gal/IMG/P_Suceso_1453937939313_1099934327828_800_800_U_2b6e4c23350a168cbc9cb7e9654f26.png",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2604,7 +2674,8 @@
     "bytes": 380283,
     "ok": true
    },
-   "pregunta_foto_url": "https://oyrsa.es/wp-content/uploads/2024/02/vista-trasera-joven-discapacidad-sentado-silla-ruedas-usando-rampa-subir-scaled-1.jpg"
+   "pregunta_foto_url": "https://oyrsa.es/wp-content/uploads/2024/02/vista-trasera-joven-discapacidad-sentado-silla-ruedas-usando-rampa-subir-scaled-1.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2639,7 +2710,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/NOINST63ABHWBKW4VZ3TL34YQI.jpg"
+   "pregunta_foto_url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/NOINST63ABHWBKW4VZ3TL34YQI.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2674,7 +2746,8 @@
     "bytes": 129504,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.bloghoptoys.es/wp-content/uploads/2015/12/ninos-adorables-sentados-en-las-piernas-de-papa-noel-en-navidad_1187-753.jpg"
+   "pregunta_foto_url": "https://www.bloghoptoys.es/wp-content/uploads/2015/12/ninos-adorables-sentados-en-las-piernas-de-papa-noel-en-navidad_1187-753.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2709,7 +2782,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "http://plateasantafe.com.ar/agregados/fotosAgenda/52658823267f91e67056ed.jpg"
+   "pregunta_foto_url": "http://plateasantafe.com.ar/agregados/fotosAgenda/52658823267f91e67056ed.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2744,7 +2818,8 @@
     "bytes": 348217,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.juegosalairelibre.com/cdnassets/landings/imatges/fons/toboganes-uso-publico.jpg"
+   "pregunta_foto_url": "https://www.juegosalairelibre.com/cdnassets/landings/imatges/fons/toboganes-uso-publico.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -2779,7 +2854,8 @@
     "bytes": 217782,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.lacomarcadetorrijos.com/san-gil-abad-torrijos-procesion-2026/torrijos-san-gil-abad-6/"
+   "pregunta_foto_url": "https://www.lacomarcadetorrijos.com/san-gil-abad-torrijos-procesion-2026/torrijos-san-gil-abad-6/",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-001",
@@ -2814,7 +2890,8 @@
     "content_type": "image/jpeg",
     "bytes": 600000,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-002",
@@ -2849,7 +2926,8 @@
     "content_type": "image/webp",
     "bytes": 239172,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-galicia-003",
@@ -2884,7 +2962,8 @@
     "content_type": "image/png",
     "bytes": 4821,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-004",
@@ -2919,7 +2998,8 @@
     "content_type": "image/jpeg",
     "bytes": 54949,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-005",
@@ -2954,7 +3034,8 @@
     "content_type": "image/png",
     "bytes": 4821,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-006",
@@ -2989,7 +3070,8 @@
     "content_type": "image/jpeg",
     "bytes": 54949,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-galicia-004",
@@ -3024,7 +3106,8 @@
     "content_type": "image/jpeg",
     "bytes": 256575,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-001",
@@ -3059,7 +3142,8 @@
     "content_type": "image/jpeg",
     "bytes": 555203,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-002",
@@ -3094,7 +3178,8 @@
     "content_type": "image/jpeg",
     "bytes": 256575,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-004",
@@ -3129,7 +3214,8 @@
     "content_type": "image/jpeg",
     "bytes": 359426,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-005",
@@ -3164,7 +3250,8 @@
     "content_type": "image/jpeg",
     "bytes": 600000,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-006",
@@ -3199,7 +3286,8 @@
     "content_type": "image/jpeg",
     "bytes": 177704,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-galicia-001",
@@ -3234,7 +3322,8 @@
     "content_type": "image/jpeg",
     "bytes": 600000,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-galicia-003",
@@ -3269,7 +3358,8 @@
     "content_type": "image/jpeg",
     "bytes": 413776,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-100",
@@ -3304,7 +3394,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://images.mnstatic.com/e6/bf/e6bf24751de2edbe96d38f86f5fa9c52.jpg"
+   "pregunta_foto_url": "https://images.mnstatic.com/e6/bf/e6bf24751de2edbe96d38f86f5fa9c52.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-101",
@@ -3339,7 +3430,8 @@
     "content_type": "image/jpeg",
     "bytes": 600000,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-102",
@@ -3374,7 +3466,8 @@
     "bytes": 4978,
     "ok": true
    },
-   "pregunta_foto_url": "https://diariogallego.es/media/2026/12/a-xunta-reivindica-o-marisco-como-parte-dunha-dieta-saudable-no-trail-de-lousame.webp"
+   "pregunta_foto_url": "https://diariogallego.es/media/2026/12/a-xunta-reivindica-o-marisco-como-parte-dunha-dieta-saudable-no-trail-de-lousame.webp",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-103",
@@ -3409,7 +3502,8 @@
     "bytes": 40755,
     "ok": true
    },
-   "pregunta_foto_url": "https://viajandoenautocaravana.es/wp-content/uploads/2026/12/costa-da-morte-prepara-criterios-comunes-para-la-autocaravan.jpg"
+   "pregunta_foto_url": "https://viajandoenautocaravana.es/wp-content/uploads/2026/12/costa-da-morte-prepara-criterios-comunes-para-la-autocaravan.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-104",
@@ -3444,7 +3538,8 @@
     "bytes": 194472,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/10/MUGARDOS-escola-musica-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/10/MUGARDOS-escola-musica-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-galicia-105",
@@ -3479,7 +3574,8 @@
     "bytes": 100168,
     "ok": true
    },
-   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/san-silvestre-papa-noel-correndo-636x427.jpg"
+   "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/san-silvestre-papa-noel-correndo-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -3514,7 +3610,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.ayto-torrejon.es/sites/default/files/2025-12/belen%20museo2.jpg"
+   "pregunta_foto_url": "https://www.ayto-torrejon.es/sites/default/files/2025-12/belen%20museo2.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -3549,7 +3646,8 @@
     "bytes": 156444,
     "ok": true
    },
-   "pregunta_foto_url": "https://ocioriasaltas.com/_astro/eventos--navidad-en-ferrol.dUV6nZiC_Z1v8MYw.jpeg?dpl=dpl_Dmm5qaL1Q2PEU4W8fVULMDeL3N8o"
+   "pregunta_foto_url": "https://ocioriasaltas.com/_astro/eventos--navidad-en-ferrol.dUV6nZiC_Z1v8MYw.jpeg?dpl=dpl_Dmm5qaL1Q2PEU4W8fVULMDeL3N8o",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -3584,7 +3682,8 @@
     "content_type": "image/jpeg",
     "bytes": 195159,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -3619,7 +3718,8 @@
     "bytes": 39269,
     "ok": true
    },
-   "pregunta_foto_url": "https://img.lavdg.com/sc/XeM-HzihnXr79Y_uEDHTiiH1cp4=/480x/2025/12/25/00121766686681358524289/Foto/V27D8321.jpg"
+   "pregunta_foto_url": "https://img.lavdg.com/sc/XeM-HzihnXr79Y_uEDHTiiH1cp4=/480x/2025/12/25/00121766686681358524289/Foto/V27D8321.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3654,7 +3754,8 @@
     "bytes": 99437,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.plusarts.es//pics_fotosproductos/424/xof1319.jpg"
+   "pregunta_foto_url": "https://www.plusarts.es//pics_fotosproductos/424/xof1319.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3689,7 +3790,8 @@
     "bytes": 149268,
     "ok": true
    },
-   "pregunta_foto_url": "https://megaconstrucciones.net/images/puertos/foto7/vigo-puerto-78.jpg"
+   "pregunta_foto_url": "https://megaconstrucciones.net/images/puertos/foto7/vigo-puerto-78.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3724,7 +3826,8 @@
     "bytes": 108532,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.paxinasgalegas.es/fiestas/ii-certame-intermunicipal-de-rondallas-vigo_img53801n1t0.jpg"
+   "pregunta_foto_url": "https://www.paxinasgalegas.es/fiestas/ii-certame-intermunicipal-de-rondallas-vigo_img53801n1t0.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3759,7 +3862,8 @@
     "bytes": 77980,
     "ok": true
    },
-   "pregunta_foto_url": "https://baliza.news/media/46/navidad-vigo-luces-horario-noria.png"
+   "pregunta_foto_url": "https://baliza.news/media/46/navidad-vigo-luces-horario-noria.png",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3794,7 +3898,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://soschmecktspanien.tahayhub.com/wp-content/uploads/sites/7/2026/12/empanada-gallega-mit-bonito-und-paprika.webp"
+   "pregunta_foto_url": "https://soschmecktspanien.tahayhub.com/wp-content/uploads/sites/7/2026/12/empanada-gallega-mit-bonito-und-paprika.webp",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3829,7 +3934,8 @@
     "bytes": 221669,
     "ok": true
    },
-   "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/concerto-de-Nadal-2026-Deputacion-Ourense-636x427.jpg"
+   "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/concerto-de-Nadal-2026-Deputacion-Ourense-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3864,7 +3970,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://cdn.corner.inc/place-photo/google-gallery/1904424/ab7f8667a818e9d1265c24b855614286-2048.jpeg"
+   "pregunta_foto_url": "https://cdn.corner.inc/place-photo/google-gallery/1904424/ab7f8667a818e9d1265c24b855614286-2048.jpeg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3899,7 +4006,8 @@
     "bytes": 485934,
     "ok": true
    },
-   "pregunta_foto_url": "https://res.cloudinary.com/opera-national-de-paris/image/upload/f_webp,q_auto,c_fill,ar_16:9,g_center,w_1920/v1791450266/_0202619_xbovfa.jpg"
+   "pregunta_foto_url": "https://res.cloudinary.com/opera-national-de-paris/image/upload/f_webp,q_auto,c_fill,ar_16:9,g_center,w_1920/v1791450266/_0202619_xbovfa.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3934,7 +4042,8 @@
     "bytes": 131005,
     "ok": true
    },
-   "pregunta_foto_url": "https://ocioengalicia.com/wp-content/uploads/thumbs/2026/09/xabier-diaz-adufeiras-de-salitre-lugo-2026-535x359.jpg"
+   "pregunta_foto_url": "https://ocioengalicia.com/wp-content/uploads/thumbs/2026/09/xabier-diaz-adufeiras-de-salitre-lugo-2026-535x359.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -3969,7 +4078,8 @@
     "bytes": 178095,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.holyart.es/blog/wp-content/uploads/sites/13/2023/11/Los-mas-bonitos-mercadillos-navidenos-de-Europa.jpg"
+   "pregunta_foto_url": "https://www.holyart.es/blog/wp-content/uploads/sites/13/2023/11/Los-mas-bonitos-mercadillos-navidenos-de-Europa.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -4004,7 +4114,8 @@
     "bytes": 107126,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.educaciontrespuntocero.com/wp-content/uploads/2025/04/campamento-1.jpg"
+   "pregunta_foto_url": "https://www.educaciontrespuntocero.com/wp-content/uploads/2025/04/campamento-1.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -4039,7 +4150,8 @@
     "bytes": 170601,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.heimat-trier.de/wp-content/uploads/2023/12/20231205_134854.jpg"
+   "pregunta_foto_url": "https://www.heimat-trier.de/wp-content/uploads/2023/12/20231205_134854.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -4074,7 +4186,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.letslearnspanish.co.uk/wp-content/uploads/2018/12/Navidad-Luces.jpg"
+   "pregunta_foto_url": "https://www.letslearnspanish.co.uk/wp-content/uploads/2018/12/Navidad-Luces.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -4109,7 +4222,8 @@
     "bytes": 443204,
     "ok": true
    },
-   "pregunta_foto_url": "https://xtraice.com/wp-content/uploads/2025/02/cuanto-cuesta-alquiler-pista-hielo-sintetico-1.webp"
+   "pregunta_foto_url": "https://xtraice.com/wp-content/uploads/2025/02/cuanto-cuesta-alquiler-pista-hielo-sintetico-1.webp",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -4144,7 +4258,8 @@
     "bytes": 41953,
     "ok": true
    },
-   "pregunta_foto_url": "https://img.lavdg.com/sc/yGT84XXDUdfk5zyen0_RoPDumtE=/480x/2026/11/22/00121795370942152771737/Foto/a_20261122_183849019.jpg"
+   "pregunta_foto_url": "https://img.lavdg.com/sc/yGT84XXDUdfk5zyen0_RoPDumtE=/480x/2026/11/22/00121795370942152771737/Foto/a_20261122_183849019.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -4179,7 +4294,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.oberpfaelzerwald.de/images/5_AJGjz8l1M/rs:fill:1920:0/dpr:1.5/cb:/g:ce/aHR0cHM6Ly9pbXhwbGF0Zm9ybS1jdXN0LW9wZi5mc24xLnlvdXItb2JqZWN0c3RvcmFnZS5jb20vbWVkaWEvcGwtYmVyZ2VyLWtyaXBwZW5zY2hhdV9yZWluaG9sZC16YXBmLmpwZw"
+   "pregunta_foto_url": "https://www.oberpfaelzerwald.de/images/5_AJGjz8l1M/rs:fill:1920:0/dpr:1.5/cb:/g:ce/aHR0cHM6Ly9pbXhwbGF0Zm9ybS1jdXN0LW9wZi5mc24xLnlvdXItb2JqZWN0c3RvcmFnZS5jb20vbWVkaWEvcGwtYmVyZ2VyLWtyaXBwZW5zY2hhdV9yZWluaG9sZC16YXBmLmpwZw",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -4214,7 +4330,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.grancanaria.com/turismo/uploads/pics/8_02.jpg"
+   "pregunta_foto_url": "https://www.grancanaria.com/turismo/uploads/pics/8_02.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -4249,7 +4366,8 @@
     "bytes": 244355,
     "ok": true
    },
-   "pregunta_foto_url": "https://miviaje.com/wp-content/uploads/2019/05/casa-museo-rosalia-castro.jpg?auto=format%2Ccompress&quality=75&width=3840&height=2160&fit=cover&gravity=center&sharp=true&progressive=true"
+   "pregunta_foto_url": "https://miviaje.com/wp-content/uploads/2019/05/casa-museo-rosalia-castro.jpg?auto=format%2Ccompress&quality=75&width=3840&height=2160&fit=cover&gravity=center&sharp=true&progressive=true",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -4284,7 +4402,8 @@
     "bytes": 276919,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.agencianinja.com/interno/uploads/seo/publicaciones/img_c_63ae314a80a1c.jpg"
+   "pregunta_foto_url": "https://www.agencianinja.com/interno/uploads/seo/publicaciones/img_c_63ae314a80a1c.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -4319,7 +4438,8 @@
     "bytes": 90334,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.elnuevodia.com/resizer/v2/RK5O34B2PNBIJBDVQG4F2TNKCE.jpg?auth=324b8e494542d645ae210267984640e2f7e2d45508f958bb434500b05cf7ac67&quality=75&width=930&smart=true"
+   "pregunta_foto_url": "https://www.elnuevodia.com/resizer/v2/RK5O34B2PNBIJBDVQG4F2TNKCE.jpg?auth=324b8e494542d645ae210267984640e2f7e2d45508f958bb434500b05cf7ac67&quality=75&width=930&smart=true",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -4354,7 +4474,8 @@
     "bytes": 245757,
     "ok": true
    },
-   "pregunta_foto_url": "https://lugoxa.com/wp-content/uploads/thumbs/2026/12/premios-deporte-xunta-636x427.jpg"
+   "pregunta_foto_url": "https://lugoxa.com/wp-content/uploads/thumbs/2026/12/premios-deporte-xunta-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -4389,7 +4510,8 @@
     "bytes": 178478,
     "ok": true
    },
-   "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/Amencer-Ourense-Operacion-Quilo-2026-636x427.jpg"
+   "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/Amencer-Ourense-Operacion-Quilo-2026-636x427.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -4424,7 +4546,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://galicia.info/wp-content/uploads/2026/12/pontevedra-peregrina-archivo.jpg"
+   "pregunta_foto_url": "https://galicia.info/wp-content/uploads/2026/12/pontevedra-peregrina-archivo.jpg",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -4459,7 +4582,8 @@
     "bytes": 150783,
     "ok": true
    },
-   "pregunta_foto_url": "https://eldepartamental.es/wp-content/uploads/2026/08/IMG_20260810_135335-1024x576.jpg"
+   "pregunta_foto_url": "https://eldepartamental.es/wp-content/uploads/2026/08/IMG_20260810_135335-1024x576.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -4494,7 +4618,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "pregunta_foto_url": "https://gcdiario.com/wp-content/uploads/2022/12/20221221114835.jpg"
+   "pregunta_foto_url": "https://gcdiario.com/wp-content/uploads/2022/12/20221221114835.jpg",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-espana-001",
@@ -4529,7 +4654,8 @@
     "content_type": "image/webp",
     "bytes": 88284,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-espana-002",
@@ -4564,7 +4690,8 @@
     "content_type": "image/jpeg",
     "bytes": 215763,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-espana-003",
@@ -4599,7 +4726,8 @@
     "content_type": "image/jpeg",
     "bytes": 241302,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-espana-004",
@@ -4634,7 +4762,8 @@
     "content_type": "image/webp",
     "bytes": 88284,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-espana-002",
@@ -4669,7 +4798,8 @@
     "content_type": "image/webp",
     "bytes": 88284,
     "ok": true
-   }
+   },
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-espana-001",
@@ -4704,7 +4834,8 @@
     "content_type": "image/jpeg",
     "bytes": 22738,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-espana-002",
@@ -4739,7 +4870,8 @@
     "content_type": "image/jpeg",
     "bytes": 177704,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-espana-002",
@@ -4774,7 +4906,8 @@
     "content_type": "image/jpeg",
     "bytes": 600000,
     "ok": true
-   }
+   },
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "España",
@@ -4809,7 +4942,8 @@
     "bytes": 184769,
     "ok": true
    },
-   "pregunta_foto_url": "https://efeagro.com/wp-content/uploads/2023/12/GRAF9467-ESPANA-BELEN-CHOCOLATE.jpg"
+   "pregunta_foto_url": "https://efeagro.com/wp-content/uploads/2023/12/GRAF9467-ESPANA-BELEN-CHOCOLATE.jpg",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "España",
@@ -4844,7 +4978,8 @@
     "bytes": 213683,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.lavozdelsur.es/jpg-media/articulos-214481-social.jpg"
+   "pregunta_foto_url": "https://www.lavozdelsur.es/jpg-media/articulos-214481-social.jpg",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "España",
@@ -4879,7 +5014,8 @@
     "bytes": 277290,
     "ok": true
    },
-   "pregunta_foto_url": "https://www.oceanografic.org/wp-content/uploads/2026/11/Cabecera-Web-scaled.png"
+   "pregunta_foto_url": "https://www.oceanografic.org/wp-content/uploads/2026/11/Cabecera-Web-scaled.png",
+   "iframe_estado": "bloqueado"
   }
  ],
  "lugares": {
@@ -5754,7 +5890,8 @@
    },
    "tipo": "noticia",
    "orden_portadas": 1,
-   "coincidencia_portadas": "Nochevieja/campanadas: tema de fin de año en casi todas las portadas del 31/12/2026 (lasportadas.es)"
+   "coincidencia_portadas": "Nochevieja/campanadas: tema de fin de año en casi todas las portadas del 31/12/2026 (lasportadas.es)",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-galicia-001",
@@ -5792,7 +5929,8 @@
    },
    "tipo": "noticia",
    "orden_portadas": 2,
-   "coincidencia_portadas": "Año Santo 2027/Puerta Santa: portada de La Voz de Galicia y tema gallego del día en lasportadas.es"
+   "coincidencia_portadas": "Año Santo 2027/Puerta Santa: portada de La Voz de Galicia y tema gallego del día en lasportadas.es",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-portadas-003",
@@ -5823,7 +5961,8 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "«El euro cumple 25 años» en portada de Diario de Navarra y tema económico del día"
+   "coincidencia_portadas": "«El euro cumple 25 años» en portada de Diario de Navarra y tema económico del día",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-portadas-004",
@@ -5854,7 +5993,8 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "Precios y economía doméstica de enero: portada de 20 Minutos y tema coincidente de fin de año"
+   "coincidencia_portadas": "Precios y economía doméstica de enero: portada de 20 Minutos y tema coincidente de fin de año",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-portadas-005",
@@ -5885,7 +6025,8 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "«La luz, el agua o el gas subirán desde el 1 de enero»: portada de 20 Minutos"
+   "coincidencia_portadas": "«La luz, el agua o el gas subirán desde el 1 de enero»: portada de 20 Minutos",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-portadas-006",
@@ -5916,7 +6057,8 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "«La ola epidémica de la gripe crece en Galicia»: portada de La Voz de Galicia"
+   "coincidencia_portadas": "«La ola epidémica de la gripe crece en Galicia»: portada de La Voz de Galicia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-portadas-007",
@@ -5947,7 +6089,8 @@
    "foto_verificada": true,
    "foto_verificacion": "GET 200 con Referer externo 31/12/2026",
    "tipo": "noticia",
-   "coincidencia_portadas": "Tiempo de Nochevieja y Año Nuevo: tema coincidente en portadas del norte y nacionales"
+   "coincidencia_portadas": "Tiempo de Nochevieja y Año Nuevo: tema coincidente en portadas del norte y nacionales",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-001",
@@ -5983,7 +6126,8 @@
     "bytes": 79857,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-002",
@@ -6019,7 +6163,8 @@
     "bytes": 79857,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-003",
@@ -6055,7 +6200,8 @@
     "bytes": 91975,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-004",
@@ -6091,7 +6237,8 @@
     "bytes": 291797,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-005",
@@ -6127,7 +6274,8 @@
     "bytes": 203991,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-006",
@@ -6163,7 +6311,8 @@
     "bytes": 167148,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-coruna-007",
@@ -6199,7 +6348,8 @@
     "bytes": 104891,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-008",
@@ -6235,7 +6385,8 @@
     "bytes": 79857,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-009",
@@ -6271,7 +6422,8 @@
     "bytes": 277088,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-coruna-010",
@@ -6307,7 +6459,8 @@
     "bytes": 319956,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-coruna-002",
@@ -6343,7 +6496,8 @@
     "bytes": 228711,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-coruna-003",
@@ -6379,7 +6533,8 @@
     "bytes": 177704,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-coruna-004",
@@ -6415,7 +6570,8 @@
     "bytes": 186065,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-coruna-001",
@@ -6451,7 +6607,8 @@
     "bytes": 184292,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-001",
@@ -6487,7 +6644,8 @@
     "bytes": 172848,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-008",
@@ -6523,7 +6681,8 @@
     "bytes": 248167,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-009",
@@ -6559,7 +6718,8 @@
     "bytes": 144243,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-010",
@@ -6595,7 +6755,8 @@
     "bytes": 117627,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-011",
@@ -6631,7 +6792,8 @@
     "bytes": 204944,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-coruna-012",
@@ -6667,7 +6829,8 @@
     "bytes": 253089,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-100",
@@ -6703,7 +6866,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://img.modaengafas.com/wp-content/uploads/2019/10/turismo-playa-recurso.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-101",
@@ -6739,7 +6903,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://urnietakosalesiarrak.com/wp-content/uploads/2021/12/carpa-circo-color-rojo-blanco_1308-37417.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-102",
@@ -6775,7 +6940,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.espanafascinante.com/media/espanafascinante/images/2024/08/14/20240814093705436034.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-103",
@@ -6811,7 +6977,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://globaltag.mx/fotos/estadio.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-106",
@@ -6847,7 +7014,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/01/A-CORUNA-bus-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-107",
@@ -6883,7 +7051,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-noite-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-coruna-108",
@@ -6919,7 +7088,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/A-CORUNA-concello-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-109",
@@ -6955,7 +7125,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://oleiros.online/rails/active_storage/blobs/g3wff5atn8d7dptvu0n09cfmkxtv",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-110",
@@ -6991,7 +7162,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/11/OLEIROS-pista-xeo-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-111",
@@ -7027,7 +7199,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/OLEIROS-belen-lians-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-112",
@@ -7063,7 +7236,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/desexos-2027-Oleiros-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-113",
@@ -7099,7 +7273,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/08/OLEIROS-casa-concello-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-114",
@@ -7135,7 +7310,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/terreos-Oleiros-para-aspanaes-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-115",
@@ -7171,7 +7347,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/Big-Band-municipal-Oleiros-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-116",
@@ -7207,7 +7384,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/OLEIROS-biosfera-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-117",
@@ -7243,7 +7421,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://diariogallego.es/media/2026/12/o-concello-de-culleredo-presenta-a-sua-programacion-completa-de-nadal-con-actividades-para-todos-os-publicos.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-118",
@@ -7279,7 +7458,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/luces-Nadal-Culleredo-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-119",
@@ -7315,7 +7495,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.calendarioespana.com/img/news/ES/2026/12/cabalgatas-de-reyes-el-martes-5-de-enero-la-noche-previa-al-festivo-del-miercoles-6-en-toda-espana-inl-1-qex640.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-120",
@@ -7351,7 +7532,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://teleasistencia.es/storage/redactor/sHxoGxg9s8hLDSCkphRpWN4n0ecrNp.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-122",
@@ -7387,7 +7569,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ninhosdesonho.com/imagens/blogue/artigo/2026-10-15/2026-10-15_1.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-123",
@@ -7423,7 +7606,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://estaticos-cdn.prensaiberica.es/clip/22358486-c869-4e3d-82fc-14198ea08f89_source-aspect-ratio_default_0.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-124",
@@ -7459,7 +7643,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.radioseibo.org/wp-content/uploads/2023/06/campamentos-01.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-125",
@@ -7495,7 +7680,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://negociocloudrentable.itreseller.es/files/202312/industria.png",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-126",
@@ -7531,7 +7717,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/03/ARTEIXO-casa-do-concello-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-127",
@@ -7567,7 +7754,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ARTEIXO-meicende-centro-de-saude-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-128",
@@ -7603,7 +7791,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.pozuelodealarcon.org/sites/default/files/2022-12/Arranca-Tren-de-la-Navidad-(2)_.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-129",
@@ -7639,7 +7828,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/02/CONCELLO-DE-SADA-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-130",
@@ -7675,7 +7865,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/BETANZOS-luces-nadal-3-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-131",
@@ -7711,7 +7902,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://lasagranoticias.es/uploads/2026/12/villaseca-san-silvestre-archivo-e0ef92fa.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-132",
@@ -7747,7 +7939,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/12/ABEGONDO-torneo-cancro-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-133",
@@ -7783,7 +7976,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.abegondo.info/user/pages/03.blog/abegondo-abre-el-plazo-de-alegaciones-al-modificado-del-itinerario-peatonal-del/camino%20meangos.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-comarca-134",
@@ -7819,7 +8013,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/ABEGONDO-historicas-futbol-feminino-crendes-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-135",
@@ -7855,7 +8050,8 @@
     "bytes": 174743,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-136",
@@ -7891,7 +8087,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2025/12/CARRAL-concurso-luces-nadal-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-comarca-137",
@@ -7927,7 +8124,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://static.guiainfantil.com/media/42358/tradicional-cabalgata-de-reyes.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -7963,7 +8161,8 @@
     "bytes": 529677,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -7999,7 +8198,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://cdn-blog.superprof.com/blog_gb/wp-content/uploads/2026/01/church-choir-stage-perform-service.jpg.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-26",
@@ -8035,7 +8235,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://baliza.news/media/48/nochevieja-coruna-san-silvestre-que-abre.png",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8071,7 +8272,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://coroscanarios.org/wp-content/uploads/2019/11/IMG_3857-scaled.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-26",
@@ -8107,7 +8309,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://elblog.bintercanarias.com/hs-fs/hubfs/Aquarium_Finisterrae-1.jpg?width=6660&name=Aquarium_Finisterrae-1.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -8143,7 +8346,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://img.travesiasdigital.com/2026/08/00-header-renovaciones-de-museos.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-28",
@@ -8179,7 +8383,8 @@
     "bytes": 170902,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-25",
@@ -8215,7 +8420,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://payaarquitectos.com/wp-content/uploads/2024/02/11-017_CG-Tecnica_02.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-26",
@@ -8251,7 +8457,8 @@
     "bytes": 529677,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-26",
@@ -8287,7 +8494,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://mundoestrellagalicia.es/content/mega/es/home/blog/categorias/galicia/que-ver-en-a-coruna/_jcr_content/root/container/container/multi_image_1882056453/image-1.coreimg.png/1715587239942/img-mega-blog-que-ver-puerto-es.png",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -8323,7 +8531,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://bicosshop.com/themes/bicosshop/assets/img/bicos-home-juguetes.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8359,7 +8568,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://foodandpleasure.com/wp-content/uploads/2025/11/mercados-navidenos-en-europa8-1200x801.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -8395,7 +8605,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://esnavidad.com/assets/images/thumbs/xmas-trad-es-cabalgata.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8431,7 +8642,8 @@
     "bytes": 485934,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8467,7 +8679,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.coruna.gal/IMG/P_Suceso_1453937939313_1099934327828_800_800_U_2b6e4c23350a168cbc9cb7e9654f26.png",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8503,7 +8716,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://oyrsa.es/wp-content/uploads/2024/02/vista-trasera-joven-discapacidad-sentado-silla-ruedas-usando-rampa-subir-scaled-1.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8539,7 +8753,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/NOINST63ABHWBKW4VZ3TL34YQI.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8575,7 +8790,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.bloghoptoys.es/wp-content/uploads/2015/12/ninos-adorables-sentados-en-las-piernas-de-papa-noel-en-navidad_1187-753.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8611,7 +8827,8 @@
     "ok": true
    },
    "pregunta_foto_url": "http://plateasantafe.com.ar/agregados/fotosAgenda/52658823267f91e67056ed.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8647,7 +8864,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.juegosalairelibre.com/cdnassets/landings/imatges/fons/toboganes-uso-publico.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -8683,7 +8901,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.lacomarcadetorrijos.com/san-gil-abad-torrijos-procesion-2026/torrijos-san-gil-abad-6/",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-002",
@@ -8719,7 +8938,8 @@
     "bytes": 239172,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-31-galicia-003",
@@ -8755,7 +8975,8 @@
     "bytes": 4821,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-004",
@@ -8791,7 +9012,8 @@
     "bytes": 54949,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-005",
@@ -8827,7 +9049,8 @@
     "bytes": 4821,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-galicia-006",
@@ -8863,7 +9086,8 @@
     "bytes": 54949,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-galicia-004",
@@ -8899,7 +9123,8 @@
     "bytes": 256575,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-001",
@@ -8935,7 +9160,8 @@
     "bytes": 555203,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-002",
@@ -8971,7 +9197,8 @@
     "bytes": 256575,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-004",
@@ -9007,7 +9234,8 @@
     "bytes": 359426,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-005",
@@ -9043,7 +9271,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-galicia-006",
@@ -9079,7 +9308,8 @@
     "bytes": 177704,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-28-galicia-001",
@@ -9115,7 +9345,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-galicia-003",
@@ -9151,7 +9382,8 @@
     "bytes": 413776,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-100",
@@ -9187,7 +9419,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://images.mnstatic.com/e6/bf/e6bf24751de2edbe96d38f86f5fa9c52.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-101",
@@ -9223,7 +9456,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-102",
@@ -9259,7 +9493,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://diariogallego.es/media/2026/12/a-xunta-reivindica-o-marisco-como-parte-dunha-dieta-saudable-no-trail-de-lousame.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-103",
@@ -9295,7 +9530,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://viajandoenautocaravana.es/wp-content/uploads/2026/12/costa-da-morte-prepara-criterios-comunes-para-la-autocaravan.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-27-galicia-104",
@@ -9331,7 +9567,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/10/MUGARDOS-escola-musica-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-27-galicia-105",
@@ -9367,7 +9604,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://acorunaxa.com/wp-content/uploads/thumbs/2026/11/san-silvestre-papa-noel-correndo-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -9403,7 +9641,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.ayto-torrejon.es/sites/default/files/2025-12/belen%20museo2.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -9439,7 +9678,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ocioriasaltas.com/_astro/eventos--navidad-en-ferrol.dUV6nZiC_Z1v8MYw.jpeg?dpl=dpl_Dmm5qaL1Q2PEU4W8fVULMDeL3N8o",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -9475,7 +9715,8 @@
     "bytes": 195159,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -9511,7 +9752,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://img.lavdg.com/sc/XeM-HzihnXr79Y_uEDHTiiH1cp4=/480x/2025/12/25/00121766686681358524289/Foto/V27D8321.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9547,7 +9789,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.plusarts.es//pics_fotosproductos/424/xof1319.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9583,7 +9826,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://megaconstrucciones.net/images/puertos/foto7/vigo-puerto-78.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9619,7 +9863,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.paxinasgalegas.es/fiestas/ii-certame-intermunicipal-de-rondallas-vigo_img53801n1t0.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9655,7 +9900,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://baliza.news/media/46/navidad-vigo-luces-horario-noria.png",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9691,7 +9937,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://soschmecktspanien.tahayhub.com/wp-content/uploads/sites/7/2026/12/empanada-gallega-mit-bonito-und-paprika.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9727,7 +9974,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/concerto-de-Nadal-2026-Deputacion-Ourense-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9763,7 +10011,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://cdn.corner.inc/place-photo/google-gallery/1904424/ab7f8667a818e9d1265c24b855614286-2048.jpeg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9799,7 +10048,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://res.cloudinary.com/opera-national-de-paris/image/upload/f_webp,q_auto,c_fill,ar_16:9,g_center,w_1920/v1791450266/_0202619_xbovfa.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9835,7 +10085,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ocioengalicia.com/wp-content/uploads/thumbs/2026/09/xabier-diaz-adufeiras-de-salitre-lugo-2026-535x359.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9871,7 +10122,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.holyart.es/blog/wp-content/uploads/sites/13/2023/11/Los-mas-bonitos-mercadillos-navidenos-de-Europa.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -9907,7 +10159,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.educaciontrespuntocero.com/wp-content/uploads/2025/04/campamento-1.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -9943,7 +10196,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.heimat-trier.de/wp-content/uploads/2023/12/20231205_134854.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -9979,7 +10233,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.letslearnspanish.co.uk/wp-content/uploads/2018/12/Navidad-Luces.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -10015,7 +10270,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://xtraice.com/wp-content/uploads/2025/02/cuanto-cuesta-alquiler-pista-hielo-sintetico-1.webp",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -10051,7 +10307,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://img.lavdg.com/sc/yGT84XXDUdfk5zyen0_RoPDumtE=/480x/2026/11/22/00121795370942152771737/Foto/a_20261122_183849019.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -10087,7 +10344,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.oberpfaelzerwald.de/images/5_AJGjz8l1M/rs:fill:1920:0/dpr:1.5/cb:/g:ce/aHR0cHM6Ly9pbXhwbGF0Zm9ybS1jdXN0LW9wZi5mc24xLnlvdXItb2JqZWN0c3RvcmFnZS5jb20vbWVkaWEvcGwtYmVyZ2VyLWtyaXBwZW5zY2hhdV9yZWluaG9sZC16YXBmLmpwZw",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "Galicia",
@@ -10123,7 +10381,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.grancanaria.com/turismo/uploads/pics/8_02.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "Galicia",
@@ -10159,7 +10418,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://miviaje.com/wp-content/uploads/2019/05/casa-museo-rosalia-castro.jpg?auto=format%2Ccompress&quality=75&width=3840&height=2160&fit=cover&gravity=center&sharp=true&progressive=true",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -10195,7 +10455,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.agencianinja.com/interno/uploads/seo/publicaciones/img_c_63ae314a80a1c.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -10231,7 +10492,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.elnuevodia.com/resizer/v2/RK5O34B2PNBIJBDVQG4F2TNKCE.jpg?auth=324b8e494542d645ae210267984640e2f7e2d45508f958bb434500b05cf7ac67&quality=75&width=930&smart=true",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -10267,7 +10529,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://lugoxa.com/wp-content/uploads/thumbs/2026/12/premios-deporte-xunta-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -10303,7 +10566,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://ourensexa.com/wp-content/uploads/thumbs/2026/12/Amencer-Ourense-Operacion-Quilo-2026-636x427.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -10339,7 +10603,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://galicia.info/wp-content/uploads/2026/12/pontevedra-peregrina-archivo.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "fecha": "2026-12-27",
@@ -10375,7 +10640,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://eldepartamental.es/wp-content/uploads/2026/08/IMG_20260810_135335-1024x576.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "fecha": "2026-12-27",
@@ -10411,7 +10677,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://gcdiario.com/wp-content/uploads/2022/12/20221221114835.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-espana-002",
@@ -10447,7 +10714,8 @@
     "bytes": 215763,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-espana-003",
@@ -10483,7 +10751,8 @@
     "bytes": 241302,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-31-espana-004",
@@ -10519,7 +10788,8 @@
     "bytes": 88284,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-30-espana-002",
@@ -10555,7 +10825,8 @@
     "bytes": 88284,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "id": "2026-12-29-espana-001",
@@ -10591,7 +10862,8 @@
     "bytes": 22738,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-29-espana-002",
@@ -10627,7 +10899,8 @@
     "bytes": 177704,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "id": "2026-12-28-espana-002",
@@ -10663,7 +10936,8 @@
     "bytes": 600000,
     "ok": true
    },
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "España",
@@ -10699,7 +10973,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://efeagro.com/wp-content/uploads/2023/12/GRAF9467-ESPANA-BELEN-CHOCOLATE.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "categoria": "España",
@@ -10735,7 +11010,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.lavozdelsur.es/jpg-media/articulos-214481-social.jpg",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "ok"
   },
   {
    "categoria": "España",
@@ -10771,7 +11047,8 @@
     "ok": true
    },
    "pregunta_foto_url": "https://www.oceanografic.org/wp-content/uploads/2026/11/Cabecera-Web-scaled.png",
-   "tipo": "noticia"
+   "tipo": "noticia",
+   "iframe_estado": "bloqueado"
   },
   {
    "tipo": "actividad",
@@ -14923,5 +15200,13 @@
    "Ceuta (El Mundo)",
    "política de partidos/alcaldables (La Región, El Periódico)"
   ]
+ },
+ "auditoria_enlaces_mas": {
+  "fecha": "2026-12-31",
+  "noticias": 141,
+  "iframe_ok": 105,
+  "bloqueado_texto": 36,
+  "sin_enlace": 0,
+  "nota": "iframe_estado por noticia: ok = la página original carga en iframe; bloqueado = el periódico impide iframe (X-Frame-Options/frame-ancestors) o no carga de forma fiable, el botón + muestra aviso y texto completo sin pantalla en blanco."
  }
 }

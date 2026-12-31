@@ -810,7 +810,7 @@ function feedItem(x){
  const c=feedCat(x);
  const ref=refPhoto(cleanText(x.lugar)+' '+t+' '+corto,c); /* foto real del lugar/tema si foto_url es null o falla: todas las noticias llevan foto */
  return{id:'f'+String(x.id||norm(t).replace(/[^a-z0-9]/g,'').slice(0,40)),feed:true,c,t,r:completo||largo,rCorto:corto,rMedio:medio,rLargo:largo,rCompleto:completo,
-  img:safeImg(x.foto_url)||ref,ref,e:CAT_EMOJI[c],s:'',url:safeUrl(x.fuente_url||x.url||x.enlace||x.link),q,opts,ans,prio:{'Coruña':1,'Galicia':2,'España':3,'Deporte':4}[c]||5,ordenPortadas:Number(x.orden_portadas)||99,lugar:cleanText(x.lugar)};/* la prioridad la manda la categoría, no el campo prioridad del feed: una copia sin sincronizar puede traerlo ausente o cambiado y entonces deportes salía al principio */
+  img:safeImg(x.foto_url)||ref,ref,e:CAT_EMOJI[c],s:'',url:safeUrl(x.fuente_url||x.url||x.enlace||x.link),frameBloqueado:x.iframe_estado==='bloqueado',q,opts,ans,prio:{'Coruña':1,'Galicia':2,'España':3,'Deporte':4}[c]||5,ordenPortadas:Number(x.orden_portadas)||99,lugar:cleanText(x.lugar)};/* la prioridad la manda la categoría, no el campo prioridad del feed: una copia sin sincronizar puede traerlo ausente o cambiado y entonces deportes salía al principio */
 }
 /* Arranque local garantizado: el enlace público del feed responde 403 al
    fetch desde otro origen (visor Muse incluido, sin CORS), así que en el
@@ -1890,17 +1890,17 @@ function watchNewsFrame(frame,n){
    frame-ancestors 'self', comprobado en sus cabeceras): con ellos ni se
    intenta el marco, se muestra directamente el aviso amable y el texto
    completo, nunca una pantalla en blanco. */
-const FRAME_BLOCKED=['eldiariodemadrid.es','diariogallego.es','noticiascoruna.es','abegondo.info','fotocasa.es'];
+const FRAME_BLOCKED=['eldiariodemadrid.es','diariogallego.es','noticiascoruna.es','abegondo.info','fotocasa.es','caminosantiagocompostela.com','viajandoenautocaravana.es','santiagodecompostela.gal','ocioriasaltas.com','gacetaviajera.com','nortegid.es','ociovigo.com','eldepartamental.es','murciaactualidad.com','oceanografic.org','diariodesantiago.es','cadenaser.com','elpais.com','galiciapress.es','huffingtonpost.es','articulo14.es','elfolio.es','albacete.es'];
 const frameBlocked=url=>{try{const h=new URL(url).hostname;return FRAME_BLOCKED.some(d=>h===d||h.endsWith('.'+d))}catch(e){return false}};
 function showExpanded(n,mode,notice){
  G=null;expanded=n;clearTimeout(autoTimer);
  const url=safeUrl(n.url),L=expT(),fullSents=newsFullSentences(n),full=fullSents.join(' ');
- const blockedHost=!!url&&frameBlocked(url);
+ const blockedHost=!!url&&(n.frameBloqueado||frameBlocked(url));
  expandedMode=blockedHost?'text':mode==='frame'&&url?'frame':mode==='text'?'text':(!n.feed&&url?'frame':(full.length>newsText(n,3).length+80?'text':url?'frame':'text'));
  expandedNotice=(!!notice||blockedHost)&&expandedMode==='text';
  say=n.t+'. '+full;help=t().listenAria+'. '+navLabel(t().prev);
  const arrows=floatingBar('backNews',navLabel(t().prev),false,'p',true); /* ◀ ▶ + Escuchar, capa superior */
- const bar=`<div class="newsbar"><button data-a="backNews" aria-label="${esc(t().close)}" style="font-size:1.05rem">✕ ${esc(t().close)}</button><span class="src">📰 ${esc(n.s||L.source)}</span>${expandedMode==='frame'?btn('viewText',L.viewText):(url&&!frameBlocked(url)?btn('viewOriginal',L.viewOriginal):'')}${expandedMode==='frame'?`<span class="hint">${esc(L.hint)}</span>`:''}</div>`; /* cerrar grande y siempre visible, además de la flecha ◀ */
+ const bar=`<div class="newsbar"><button data-a="backNews" aria-label="${esc(t().close)}" style="font-size:1.05rem">✕ ${esc(t().close)}</button><span class="src">📰 ${esc(n.s||L.source)}</span>${expandedMode==='frame'?btn('viewText',L.viewText):(url&&!n.frameBloqueado&&!frameBlocked(url)?btn('viewOriginal',L.viewOriginal):'')}${expandedMode==='frame'?`<span class="hint">${esc(L.hint)}</span>`:''}</div>`; /* cerrar grande y siempre visible, además de la flecha ◀ */
  if(expandedMode==='frame'){
   /* Página original protegida: iframe muy alto con pointer-events:none y
      capa transparente (.newsshield) encima que captura todos los clics, así
