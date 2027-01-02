@@ -4,10 +4,10 @@
  "fecha": "2027-01-02",
  "idioma": "es",
  "total_noticias": 146,
- "total_items": 282,
+ "total_items": 287,
  "conteos": {
   "noticia": 146,
-  "actividad": 71,
+  "actividad": 76,
   "video": 24,
   "lugar_ciudad": 40,
   "juego_html": 1
@@ -41,10 +41,10 @@
    "total": 13
   },
   "total_noticias": 146,
-  "actividades": 71,
+  "actividades": 76,
   "videos": 24,
   "lugares_ciudad": 40,
-  "total_items": 282,
+  "total_items": 287,
   "orden": "Primero las 3 de Portadas en su orden; después locales A Coruña/comarca mezcladas con las restantes de Portadas (hoy no hay restantes), luego Galicia y España. Barajar solo dentro de cada bloque."
  },
  "fuentes_locales_usadas": {
@@ -15955,6 +15955,151 @@
     "bytes": 1444073,
     "ok": true
    }
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "cancion",
+   "id": "act-cancion-001",
+   "pregunta": "Concha Piquer cantaba una copla llamada «Ojos…». ¿Qué palabra falta?",
+   "opciones": [
+    "verdes",
+    "azules",
+    "negros"
+   ],
+   "respuesta_correcta": "verdes",
+   "dato_corto": "Concha Piquer cantaba «Ojos verdes». Es una copla muy conocida.",
+   "foto_url": "https://www.revistamercurio.es/wp-content/uploads/2022/12/01-Concha-Piquer.jpg",
+   "pregunta_foto_url": "https://www.revistamercurio.es/wp-content/uploads/2022/12/01-Concha-Piquer.jpg",
+   "foto_tipo": "propia",
+   "foto_credito": "Foto real de época de Concha Piquer; fuente: Revista Mercurio https://www.revistamercurio.es/2022/12/14/primeros-espadas/ · Foto verificada 2027-01-01 y reverificada 2027-01-02 por GET con Referer externo (200, image/jpeg, 602923 bytes)",
+   "foto_fuente_pagina": "https://www.revistamercurio.es/2022/12/14/primeros-espadas/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2027-01-02",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 602923,
+    "ok": true
+   },
+   "fecha": "2027-01-02",
+   "tanda": "canciones-2027-01-02"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "cancion",
+   "id": "act-cancion-002",
+   "pregunta": "Antonio Molina cantaba una canción llamada «Soy…». ¿Qué palabra falta?",
+   "opciones": [
+    "minero",
+    "marinero",
+    "carpintero"
+   ],
+   "respuesta_correcta": "minero",
+   "dato_corto": "Antonio Molina cantaba «Soy minero». Se escuchaba mucho en la radio.",
+   "foto_url": "https://madmusic.iccmu.es/wp-content/uploads/2016/03/Molina-Antonio.jpg",
+   "pregunta_foto_url": "https://madmusic.iccmu.es/wp-content/uploads/2016/03/Molina-Antonio.jpg",
+   "foto_tipo": "propia",
+   "foto_credito": "Foto real de época de Antonio Molina; fuente: madmusic.iccmu.es · Foto verificada 2027-01-01 y reverificada 2027-01-02 por GET con Referer externo (200, image/jpeg, 676091 bytes)",
+   "foto_fuente_pagina": "https://madmusic.iccmu.es/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2027-01-02",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 676091,
+    "ok": true
+   },
+   "fecha": "2027-01-02",
+   "tanda": "canciones-2027-01-02"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "cancion",
+   "id": "act-cancion-003",
+   "pregunta": "Juanito Valderrama cantaba una canción llamada «El…». ¿Qué palabra falta?",
+   "opciones": [
+    "emigrante",
+    "marinero",
+    "labrador"
+   ],
+   "respuesta_correcta": "emigrante",
+   "dato_corto": "Juanito Valderrama cantaba «El emigrante». Es una canción que mucha gente recuerda.",
+   "foto_url": "https://img.enciclo.es/thumb/1/11/Juanito_Valderrama_40s.jpg/340px-Juanito_Valderrama_40s.jpg",
+   "pregunta_foto_url": "https://img.enciclo.es/thumb/1/11/Juanito_Valderrama_40s.jpg/340px-Juanito_Valderrama_40s.jpg",
+   "foto_tipo": "propia",
+   "foto_credito": "Foto real de época de Juanito Valderrama; fuente: enciclo.es · Foto verificada 2027-01-01 y reverificada 2027-01-02 por GET con Referer externo (200, image/jpeg, 27753 bytes)",
+   "foto_fuente_pagina": "https://enciclo.es/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2027-01-02",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 27753,
+    "ok": true
+   },
+   "fecha": "2027-01-02",
+   "tanda": "canciones-2027-01-02"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "cancion",
+   "id": "act-cancion-004",
+   "pregunta": "Lola Flores cantaba «Pena, penita,…». ¿Qué palabra falta?",
+   "opciones": [
+    "pena",
+    "alegría",
+    "flor"
+   ],
+   "respuesta_correcta": "pena",
+   "dato_corto": "Lola Flores cantaba «Pena, penita, pena». La cantaba con mucha fuerza.",
+   "foto_url": "https://s1.abcstatics.com/abc/www/multimedia/gente/2023/01/20/lola-flores-RoSolEFJgeNO1K6XrIE0yXN-1200x840@abc.jpg",
+   "pregunta_foto_url": "https://s1.abcstatics.com/abc/www/multimedia/gente/2023/01/20/lola-flores-RoSolEFJgeNO1K6XrIE0yXN-1200x840@abc.jpg",
+   "foto_tipo": "propia",
+   "foto_credito": "Foto real de época de Lola Flores; fuente: abcstatics.com · Foto verificada 2027-01-01 y reverificada 2027-01-02 por GET con Referer externo (200, image/jpeg, 141883 bytes)",
+   "foto_fuente_pagina": "https://www.abc.es/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2027-01-02",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 141883,
+    "ok": true
+   },
+   "fecha": "2027-01-02",
+   "tanda": "canciones-2027-01-02"
+  },
+  {
+   "tipo": "actividad",
+   "subtipo": "cancion",
+   "id": "act-cancion-005",
+   "pregunta": "Sara Montiel cantaba una canción llamada «La…». ¿Qué palabra falta?",
+   "opciones": [
+    "violetera",
+    "florista",
+    "costurera"
+   ],
+   "respuesta_correcta": "violetera",
+   "dato_corto": "Sara Montiel cantaba «La violetera». La violetera vendía violetas por la calle.",
+   "foto_url": "https://www.plusesmas.com/pictures/biografias/6000/6055.jpg",
+   "pregunta_foto_url": "https://www.plusesmas.com/pictures/biografias/6000/6055.jpg",
+   "foto_tipo": "propia",
+   "foto_credito": "Foto real de época de Sara Montiel; fuente: https://www.plusesmas.com/nostalgia/biografias/sara_montiel/ · Foto verificada 2027-01-01 y reverificada 2027-01-02 por GET con Referer externo (200, image/jpeg, 48987 bytes)",
+   "foto_fuente_pagina": "https://www.plusesmas.com/nostalgia/biografias/sara_montiel/",
+   "foto_verificada": true,
+   "foto_verificacion": {
+    "fecha": "2027-01-02",
+    "metodo": "GET con Referer externo; status, content-type imagen y tamaño comprobados",
+    "http_status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 48987,
+    "ok": true
+   },
+   "fecha": "2027-01-02",
+   "tanda": "canciones-2027-01-02"
   }
  ],
  "secuencia_sugerida": [
@@ -16199,5 +16344,16 @@
    "conciertos, teatro y deporte de pago del RSS",
    "club de juegos de mesa 20/02 y 13/03: ya anunciado en el ítem de agenda vigente de enero"
   ]
+ },
+ "actualizacion_2027_01_02_canciones": {
+  "tanda": "Canciones de siempre",
+  "ids": [
+   "act-cancion-001",
+   "act-cancion-002",
+   "act-cancion-003",
+   "act-cancion-004",
+   "act-cancion-005"
+  ],
+  "nota": "Aprobadas por Jesús el 2027-01-02 tras vista previa; 5 actividades act-cancion-001 a 005 con foto real de época verificada, máximo 3 opciones."
  }
 }
